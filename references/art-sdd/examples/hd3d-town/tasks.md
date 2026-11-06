@@ -1,0 +1,24 @@
+# 示例：sakura-town · 任务
+
+规格版本：v1  
+当前阶段：规格与参考  
+下一步：实际使用时核实环境并执行 TASK-001  
+依赖：工具待核实，参考未生成，G1/G2/G3 未确认
+
+表内输出全部为预期。每项执行报告及其预览写入 `evidence/handoffs/<TASK-ID>-v1*`，审阅写入 `evidence/reviews/`；这些目录包含在对应派发范围内。
+
+| TASK | 阶段 / 任务 | REQ / AST | 前置任务 / 确认 | Agent | Skill | 可写路径 | 预期产物 | 验收条件 | 状态 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TASK-001 | 规格与参考 / 小镇构图 | REQ-001 / AST-001 | 规格草案v1 | art-image-artist | art-reference-design | references/AST-001* | 参考图与提示词 | CHK-001，提交G1 | 待开始 |
+| TASK-010 | 资产规划 / 拆解与排期 | REQ-002 / AST-002、AST-003、AST-004、AST-005、AST-006 | TASK-001、G1 | art-planner | art-asset-breakdown | evidence/planning/ | AST/TASK/CHK草案 | CHK-015，主 Agent 合并 | 待开始 |
+| TASK-002 | 资产规划 / 元素正交图 | REQ-002 / AST-002、AST-004 | TASK-010、G1 | art-image-artist | art-asset-breakdown | references/AST-002/、references/AST-004/ | 原视角与正/侧/顶图 | CHK-002 | 待开始 |
+| TASK-003 | 代表样件 / 房屋与树 | REQ-002 / AST-002、AST-004 | TASK-002 | art-modeler | art-3d-modeling | assets/AST-002/、assets/AST-004/ | blend、GLB、预览与指标 | CHK-003、CHK-004，提交G2 | 待开始 |
+| TASK-004 | 批量资产 / 地面 | REQ-002 / AST-003 | TASK-003、G2 | art-modeler | art-3d-modeling | assets/AST-003/ | 地面GLB与blend | CHK-005、CHK-013中地面项 | 待开始 |
+| TASK-011 | 批量资产 / 角色与花瓣 | REQ-002 / AST-005、AST-006 | TASK-003、G2 | art-image-artist | art-2d-assets | assets/AST-005/、assets/AST-006/ | 精灵、花瓣和帧表 | CHK-005、CHK-013中图像项 | 待开始 |
+| TASK-005 | 场景雏形 / 组件与比例 | REQ-003 / AST-002、AST-003、AST-004、AST-005 | TASK-004、TASK-011、G2 | art-scene-builder | art-godot-assembly | godot/ | 组件、雏形、LAY-001 v1 | CHK-006、CHK-007，提交G3 | 待开始 |
+| TASK-006 | 完整布局 / 街道实例 | REQ-003 / AST-002、AST-003、AST-004 | TASK-005、G3 | art-scene-builder | art-godot-assembly | godot/scenes/、godot/resources/ | 4房屋、6树、完整街道 | CHK-008 | 待开始 |
+| TASK-007 | 渲染 / 黏土与光照 | REQ-004 / AST-002、AST-004 | TASK-006 | art-lookdev-artist | art-lookdev、godot-clay-render-options | godot/scenes/、godot/materials/、godot/shaders/、godot/templates/ | 材质与灯光参数、对照图 | CHK-009、CHK-014 | 待开始 |
+| TASK-008 | 交互 / 角色、花瓣、相机 | REQ-005 / AST-005、AST-006 | TASK-007 | art-interaction-builder | art-interaction | godot/scenes/、godot/scripts/、godot/project.godot | 操作场景与首帧证据 | CHK-010 | 待开始 |
+| TASK-009 | 验收 / 全量复查与性能 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 | TASK-008 | art-reviewer | art-scene-review | evidence/reviews/ | 最终报告 | CHK-011、CHK-012，全部适用项通过 | 待开始 |
+
+编号保持稳定，执行顺序以依赖为准。本表为预期排期，TASK-010 的草案由主 Agent 合并。TASK-004 与 TASK-011 写入独立目录，可按工具能力并行；主 Agent 收齐两者检查结果后再汇总 CHK-005/CHK-013。阶段审阅单独委派 art-reviewer。

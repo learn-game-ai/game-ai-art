@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot 组件渲染选项"
+  short_description: "跨工程复用六项 Godot 组件渲染参数，包含源码、材质匹配及迁移验证"
+  default_prompt: "使用 godot-clay-render-options 技能，将六个渲染选项接入当前 Godot 工程的场景组件，并适配材质名称和 UV 通道。"
