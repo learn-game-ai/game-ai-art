@@ -41,26 +41,11 @@ flowchart TD
 
 ## 三次审阅
 
-- **G1**：规格 + 当前参考图 + 固定镜头 + 视觉对照。用户看风格、构图、规模和交互目标；通过后才正式拆解与制作。
-- **G2**：覆盖关键类型的代表样件 + 尺寸/网格/面数等技术检查 + 同镜头预览 + 批量范围。样件应验证可复用的做法。
-- **G3**：运行雏形 + 布局版本 + 关键镜头截图 + 比例、通路、碰撞证据。用户确认空间关系后进入完整布局。
-
-确认必须落到具体版本；填写方式见 [decisions 模板](templates/decisions.md)。
+G1 看视觉目标，G2 看代表资源，G3 看空间关系。各节点的必备材料、推进范围和确认记录统一见 [制作规则](../../.trae/rules/art-sdd.md#三个确认点)，填写方式见 [decisions 模板](templates/decisions.md)。
 
 ## 角色与技能
 
-| 执行者 | Skill |
-| --- | --- |
-| 内置主 Agent | art-sdd-workflow |
-| art-planner | art-scene-spec、art-asset-breakdown |
-| art-image-artist | art-reference-design、art-asset-breakdown、art-2d-assets |
-| art-modeler | art-3d-modeling |
-| art-scene-builder | art-godot-assembly |
-| art-lookdev-artist | art-lookdev、godot-clay-render-options |
-| art-interaction-builder | art-interaction |
-| art-reviewer | art-scene-review |
-
-一个角色可以处理多项同类任务，但每次交接仍落实到 TASK、AST 与输入版本。共享场景按“搭建 → 渲染 → 交互”串行修改。
+[统筹技能](../../.trae/skills/art-sdd-workflow/SKILL.md#调度表)维护阶段与角色的路由；各[角色文件](../../.trae/agents/)列出对应技能和专属写入范围。维护配置时从[配置导航](../../.trae/documents/README.md)进入。
 
 ## 一次资产交接
 

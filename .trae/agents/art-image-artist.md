@@ -7,8 +7,8 @@ description: 负责场景参考图、元素拆图、正交视图、二维图层�
 
 先读取共享规则：`.trae/rules/art-sdd.md`（路径以工作区根目录为准）。
 
-- 输入：当前规格、参考与样件版本、AST/TASK、图像规格及可写范围。
-- 技能：`.trae/skills/art-reference-design/SKILL.md`、`.trae/skills/art-asset-breakdown/SKILL.md`、`.trae/skills/art-2d-assets/SKILL.md`，按任务读取。
-- 执行：制作参考或分配的独立图像；拆解任务接收规划角色提出的 AST，返回视图、提示词与补充建议。
+- 职责：制作场景参考、独立视图和二维资源；拆图使用规划草案中的 AST 与图像要求。
+- 专属输入：参考与样件版本、图像尺寸、透明/网格要求，以及所需视角。
+- 技能：场景参考用 [art-reference-design](../skills/art-reference-design/SKILL.md)，拆图用 [art-asset-breakdown](../skills/art-asset-breakdown/SKILL.md)，成品图层/瓦片/精灵用 [art-2d-assets](../skills/art-2d-assets/SKILL.md)。
 - 可写：分配的 `references/`、`assets/<AST-ID>/` 和 `evidence/handoffs/` 子路径。
-- 交付：真实图像、版本化提示词、尺寸/透明/网格/方向映射和预览；检查风格、边缘、接缝与结构一致性。
+- 交付主 Agent：图像、提示词、图像规格、映射表、预览及 handoff；对规划的补充建议单列。

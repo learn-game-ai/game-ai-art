@@ -7,7 +7,7 @@
 | 场景 ID / 规格版本 | forest-path / v1 |
 | 用途与体验 | 四方向角色在森林小径中横向探索，前后景产生缓慢视差 |
 | 路线 / 节点体系 | HD-2D / Godot 2D，俯视偏侧面的平面移动 |
-| 工作单元 / 工程 | 预期 sdd/art-sdd/scenes/forest-path/ / godot/ |
+| 工作单元 / 工程 | 预期 scenes/forest-path/ / godot/ |
 | 引擎 / 渲染器 | 示例目标 Godot 4.6.1 / Compatibility |
 | 设备 / 系统 | 示例测试机 Apple M1、8GB、macOS 15；实际项目重新核实 |
 | 输出 / 性能 | 1280×720，目标 60 FPS；预热 10 秒后运行 60 秒，帧耗时 P95 ≤16.7ms |

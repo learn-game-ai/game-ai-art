@@ -1,6 +1,6 @@
 ---
 name: art-3d-modeling
-description: 根据场景规格和元素视图进行 Blender 组件建模，控制三角面、比例、材质与导出，交付 blend、GLB 和预览
+description: 按规格和元素视图制作 Blender 三维资产；模型样件、批量建模、材质或 GLB 导出时使用，交付 blend、GLB 和预览
 ---
 
 # 三维资产制作
@@ -22,7 +22,7 @@ AST/TASK、规格、原视角与正交输入、观察范围、tris/贴图/材质
 
 ## 输出
 
-分配的 `assets/<AST-ID>/` 下版本化 blend、GLB、贴图、预览和技术指标。handoff 区分 Blender 检查和尚待 Godot 检查项。
+版本化 blend、GLB、贴图、预览和技术指标，注明已完成的 Blender 检查和尚待 Godot 验证的项目。
 
 ## 专业检查
 

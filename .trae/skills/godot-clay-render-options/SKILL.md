@@ -5,11 +5,11 @@ description: 用于在 Godot 4 的场景组件或 tscn 模板中复用、迁移�
 
 # Godot 组件渲染选项复用
 
-先读取共享规则：`.trae/rules/art-sdd.md`（路径以工作区根目录为准）。
+在 art 场景任务中使用时，先读取共享规则：`.trae/rules/art-sdd.md`（路径以工作区根目录为准）。独立复用组件时直接执行本技能，以目标工程与用户指定范围为输入。
 
 将六个检查器选项接入目标工程，保留实例隔离和可逆调参。这里的参数来自 HD-3D-test 的现有实现，不是 Godot 内建属性组合，也不依赖原工程仍在本机。
 
-本项目副本来自 `sdd/教程资源/AI游戏美术/HD-3D游戏场景/godot-clay-render-options/`。仅统一文档名称、附带提示词和 TRAE 接入说明，保留源码快照；本次流程包接入未验证 Godot 实际运行。
+本项目副本来自 `references/教程资源/AI游戏美术/HD-3D游戏场景/godot-clay-render-options/`。保留原始源码快照，说明已适配 TRAE；目标工程的运行结果需要实际验证。
 
 ## 资源与接入方式
 
@@ -33,4 +33,4 @@ description: 用于在 Godot 4 的场景组件或 tscn 模板中复用、迁移�
 
 ## 搬到其他工程
 
-把整个 `godot-clay-render-options` 文件夹复制到另一个 TRAE 工程的 `.trae/skills/`，包含 `SKILL.md`、`agents/`、`references/`、`assets/`，同时带上本流程共享规则。若当前客户端没有自动发现项目技能，直接让内置 Agent 读取 `.trae/skills/godot-clay-render-options/SKILL.md`。`agents/openai.yaml` 是保留的附带配置，TRAE 角色入口为 `.trae/agents/art-lookdev-artist.md`；不要仅复制技能入口文档。
+把整个 `godot-clay-render-options` 文件夹复制到另一个 TRAE 工程的 `.trae/skills/`，包含 `SKILL.md`、`agents/`、`references/`、`assets/`。独立使用无需携带 art 场景流程；接入该流程时，再随流程配置携带共享规则和角色。若当前客户端没有自动发现项目技能，直接让内置 Agent 读取本文件。`agents/openai.yaml` 是保留的附带配置；在本项目场景流程中由 `.trae/agents/art-lookdev-artist.md` 使用此技能。

@@ -4,7 +4,7 @@
 
 ## 开始使用
 
-1. 在 TRAE 中打开 `/Users/bytedance/Documents/aiwork` 作为项目根目录，进入内置 Agent 会话。
+1. 在 TRAE 中打开本仓库根目录，进入内置 Agent 会话。
 2. 输入场景目标，例如：
 
    ```text
@@ -17,12 +17,12 @@
    /art-start forest-path 制作横向探索的 HD-2D 森林小径，使用二维分层、瓦片与四方向角色。
    ```
 
-3. 工作单元默认建立在 `sdd/art-sdd/scenes/<scene-id>/`。流程会补齐规格，制作参考图并准备 G1 审阅材料。
+3. 工作单元默认建立在 `scenes/<scene-id>/`。流程会补齐规格，制作参考图并准备 G1 审阅材料。
 4. 用 `/art-status <scene-id>` 查看阶段与下一步；继续时使用 `/art-start <scene-id>`。
 
 本包仅包含流程配置、模板和填写示例。首次制作时核实当前会话可用的图像生成、Blender 和 Godot 能力，并记录实际引擎版本与渲染器。
 
-配置位于项目 `.trae/`。当前会话新增的配置可能需要新会话或重新打开项目才能识别；若命令或 Skill 尚未显示，可直接要求内置 Agent 读取 `.trae/commands/art-start.md` 和 `.trae/skills/art-sdd-workflow/SKILL.md`。Subagent 由内置 Agent 调用，不能彼此嵌套调用；不可调度时由主 Agent 读取对应角色与 Skill 顺序执行并注明执行方式。
+配置位于项目 `.trae/`。当前会话新增的配置可能需要新会话或重新打开项目才能识别；若命令或 Skill 尚未显示，可直接要求内置 Agent 读取 `.trae/commands/art-start.md`。调度方式见 [统筹技能](../../.trae/skills/art-sdd-workflow/SKILL.md)。
 
 ## 常用命令
 
@@ -48,12 +48,13 @@
 | command | 接收意图并选择流程入口 | [commands](../../.trae/commands/) |
 | Agent | 确定谁负责、能写哪里、如何交接 | [agents](../../.trae/agents/) |
 | Skill | 专业制作方法和阶段检查 | [skills](../../.trae/skills/) |
+| documents | 配置导航与历史归档 | [配置导航](../../.trae/documents/README.md) |
 | 模板 | 单个场景的规格与过程记录 | [templates](templates/) |
 
 阅读 [完整流程](workflow.md)；参考 [二维示例](examples/hd2d-layered/spec.md) 和 [三维示例](examples/hd3d-town/spec.md)。示例只演示记录方式，所有制作产物均为预期路径，尚未生成或验收。
 
 ## 迁移
 
-一起复制 `.trae/rules/art-sdd.md`、9 个 `art-*.md` 命令、7 个 `art-*.md` 角色、10 个 `art-*` Skill、完整 `godot-clay-render-options` Skill，以及 `sdd/art-sdd/`。目标工程已有配置时合并对应文件，并在场景规格中更新工程路径。
+一起复制 `.trae/` 中本流程的规则、命令、角色、技能和说明，以及 `references/art-sdd/` 配套资料。迁移正在制作的项目时，再携带对应 `scenes/<scene-id>/` 和外置 Godot 工程。目标已有配置时合并对应文件，并在场景规格中更新工程路径。
 
-黏土技能的 `assets/godot/.gdignore` 应保留在技能包内；部署进 Godot 时仅复制其 `templates/` 与 `shaders/`。本地教程无需随包复制，出处保留在 [来源与调整](source-notes.md)。
+黏土技能可独立迁移，具体复制范围见 [技能接入说明](../../.trae/skills/godot-clay-render-options/SKILL.md)。教程和大型源素材可按需携带，出处保留在 [来源与调整](source-notes.md)。

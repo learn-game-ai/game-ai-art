@@ -3,8 +3,8 @@
 ## 本地来源
 
 - 教程：[美术场景制作教程.md](../美术场景制作教程.md)。
-- 配套资源：`sdd/教程资源/AI游戏美术/`，本包未批量复制图片等素材。
-- 黏土技能源：`sdd/教程资源/AI游戏美术/HD-3D游戏场景/godot-clay-render-options/`；项目副本位于 [.trae/skills/godot-clay-render-options](../../.trae/skills/godot-clay-render-options/)。
+- 配套资源：`references/教程资源/AI游戏美术/`，制作时按需引用。
+- 黏土技能源：`references/教程资源/AI游戏美术/HD-3D游戏场景/godot-clay-render-options/`；项目副本位于 [.trae/skills/godot-clay-render-options](../../.trae/skills/godot-clay-render-options/)。
 - 教程注明视频作者“西高君”，BVID 为 `BV1T8aD6qEeg`、`BV13Rnh6bEao`。流程依据本地教程整理，未重新核验视频的逐句表述。
 
 ## 转为 SDD 时的处理
@@ -38,9 +38,11 @@
 
 项目配置使用 `.trae/agents/`、`.trae/commands/`、`.trae/rules/` 与 `.trae/skills/`。Subagent 继承当前模型选择，不绑定未核实的工具名称；内置 Agent 负责调度。
 
-## 本次接入验证
+## 首次接入验证记录（历史）
 
-2026-11-06 完成流程包静态检查：
+以下保留首次接入时登记的验证结果，对应整理前版本。当前目录与维护入口见 [配置导航](../../.trae/documents/README.md)。
+
+2026-11-06 首次接入记录：
 
 - 7 个 Agent、9 个 command、11 个 Skill 的配置与名称可解析，全部引用同一共享规则；本地文档链接与配置路径存在。
 - 两份示例的 REQ/AST/TASK/CHK 定义和关联完整，任务无循环依赖；样件、批量、雏形与完整布局分别受对应确认约束。

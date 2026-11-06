@@ -7,7 +7,7 @@
 | 场景 ID / 规格版本 | sakura-town / v1 |
 | 用途与体验 | 固定斜俯视镜头下，角色沿樱花街道四向漫游 |
 | 路线 / 节点体系 | HD-3D / Godot 3D；角色使用三维场景中的精灵立牌 |
-| 工作单元 / 工程 | 预期 sdd/art-sdd/scenes/sakura-town/ / godot/ |
+| 工作单元 / 工程 | 预期 scenes/sakura-town/ / godot/ |
 | 引擎 / 渲染器 | 示例目标 Godot 4.6.1 / Forward+ |
 | 设备 / 系统 | 示例测试机 Apple M1、8GB、macOS 15；实际制作重新核实 |
 | 输出 / 性能 | 1280×720，目标60 FPS；预热10秒、采样60秒，帧耗时P95≤16.7ms |

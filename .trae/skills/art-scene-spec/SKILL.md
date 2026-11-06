@@ -1,6 +1,6 @@
 ---
 name: art-scene-spec
-description: 将游戏美术场景想法整理成可制作和验收的规格，明确路线、镜头、引擎环境、资产与性能预算
+description: 编写美术场景规格；明确或补充场景需求、路线、镜头、引擎环境、资产与性能预算时使用
 ---
 
 # 场景规格
@@ -9,7 +9,7 @@ description: 将游戏美术场景想法整理成可制作和验收的规格，�
 
 ## 输入
 
-用户目标、现有参考和工程、设备约束，以及 `sdd/art-sdd/templates/spec.md`。
+用户目标、现有参考和工程、设备约束，以及 [规格模板](../../../references/art-sdd/templates/spec.md)。
 
 ## 执行
 
@@ -23,7 +23,7 @@ description: 将游戏美术场景想法整理成可制作和验收的规格，�
 
 ## 输出
 
-在分配的 `evidence/planning/` 交付规格草案、初始 CHK 草案与待明确项，提交 handoff。正式规格与确认由主 Agent 更新。
+规格草案、初始 CHK 草案、待明确项及 G1 材料清单。
 
 ## 专业检查
 
