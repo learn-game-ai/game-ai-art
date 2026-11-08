@@ -6,18 +6,19 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | CHK-001 | REQ-001 / AST-001 / TASK-001 | 画面对照 | 正交固定镜头下道路居中，4房屋与樱花层次可辨 | 未测 | evidence/reviews/CHK-001-v1.md | 未检查 |
 | CHK-002 | REQ-002 / AST-002、AST-004 / TASK-002 | 画面对照 | 正/侧/顶轮廓比例、门窗及树冠结构一致 | 未测 | evidence/reviews/CHK-002-v1.md | 未检查 |
-| CHK-003 | REQ-002 / AST-002、AST-004 / TASK-003 | 静态 | 房屋≤6000tris且4×3×3m，树≤2000tris且高3m；贴图与材质槽满足预算，GLB回读完整 | 未测 | evidence/reviews/CHK-003-v1.md | 未检查 |
+| CHK-003 | REQ-002 / AST-002、AST-004 / TASK-003 | 静态 | 房屋≤6000tris且4×3×3m，树≤2000tris且高3m；贴图与材质槽满足预算，FBX回读尺度与轴向正确 | 未测 | evidence/reviews/CHK-003-v1.md | 未检查 |
 | CHK-004 | REQ-002 / AST-002、AST-004 / TASK-003 | 画面对照 | 同镜头匹配参考，360°外部无缺面，比例和材质可辨 | 未测 | evidence/reviews/CHK-004-v1.md | 未检查 |
 | CHK-005 | REQ-002 / AST-003、AST-005、AST-006 / TASK-004、TASK-011 | 静态 | 地面≤200tris，角色192×384且3×4帧，花瓣64×64 RGBA，贴图预算满足 | 未测 | evidence/reviews/CHK-005-v1.md | 未检查 |
-| CHK-006 | REQ-003 / AST-002、AST-003、AST-005 / TASK-005 | 引擎运行 | 导入无缺失，碰撞不穿透，主通路≥2m，缩放组件正常 | 未测 | evidence/reviews/CHK-006-v1.md | 未检查 |
+| CHK-006 | REQ-003 / AST-002、AST-003、AST-005 / TASK-005 | 引擎运行 | Unity导入与C#编译无错误，Prefab及URP材质无缺失，Play Mode碰撞不穿透，主通路≥2m，缩放组件正常 | 未测 | evidence/reviews/CHK-006-v1.md | 未检查 |
 | CHK-007 | REQ-003 / AST-002、AST-003、AST-004 / TASK-005 | 画面对照 | LAY-001 v1与参考比例一致，1.6m标尺合理 | 未测 | evidence/reviews/CHK-007-v1.md | 未检查 |
 | CHK-008 | REQ-003 / AST-002、AST-003、AST-004 / TASK-006 | 引擎运行 | 4房屋6树1地面，24×16m范围内通路连续，实例尺寸正确 | 未测 | evidence/reviews/CHK-008-v1.md | 未检查 |
-| CHK-009 | REQ-004 / AST-002、AST-004 / TASK-007 | 画面对照 | 固定镜头下外墙柔和，窗灯可辨，主体无过曝，布局保持 | 未测 | evidence/reviews/CHK-009-v1.md | 未检查 |
+| CHK-009 | REQ-004 / AST-002、AST-004 / TASK-007 | 画面对照 | 固定镜头下外墙柔和，窗灯可辨，主体无过曝，布局保持；Game视图与Player效果一致 | 未测 | evidence/reviews/CHK-009-v1.md | 未检查 |
 | CHK-010 | REQ-005 / AST-005、AST-006 / TASK-008 | 引擎运行 | 四向/斜向3m/s，缩放0.75/1/1.5碰撞同步，相机投影不变；首帧有花瓣，地面下残留≤0.5m | 未测 | evidence/reviews/CHK-010-v1.md | 未检查 |
-| CHK-011 | REQ-006 / 场景级 / TASK-009 | 设备性能 | M1 8GB，1280×720，4房屋6树1地面1角色120粒子；预热10秒采样60秒P95≤16.7ms，纹理≤64MiB，可见tris≤40000 | 未测 | evidence/reviews/CHK-011-v1.md | 未检查 |
-| CHK-012 | REQ-006 / 场景级 / TASK-009 | 静态 | blend/GLB/PNG、工程入口、操作说明和检查证据齐全，确认版本有效 | 未测 | evidence/reviews/CHK-012-v1.md | 未检查 |
+| CHK-011 | REQ-006 / 场景级 / TASK-009 | 设备性能 | macOS Player，M1 8GB，1280×720，4房屋6树1地面1角色120粒子；预热10秒采样60秒P95≤16.7ms，纹理≤64MiB，可见tris≤40000 | 未测 | evidence/reviews/CHK-011-v1.md | 未检查 |
+| CHK-012 | REQ-006 / 场景级 / TASK-009 | 静态 | blend/FBX/PNG、Unity工程Assets及.meta、Packages锁定文件、ProjectSettings、入口Scene、Player、操作说明和证据齐全，确认版本有效 | 未测 | evidence/reviews/CHK-012-v1.md | 未检查 |
 | CHK-013 | REQ-002 / AST-003、AST-005、AST-006 / TASK-004、TASK-011 | 画面对照 | 地面色板匹配样件，角色帧无结构跳变，花瓣透明边缘干净 | 未测 | evidence/reviews/CHK-013-v1.md | 未检查 |
 | CHK-014 | REQ-004 / AST-002、AST-004 / TASK-007 | 引擎运行 | 同模型双实例不串色，反复调参不累积，关闭柔化恢复原材质 | 未测 | evidence/reviews/CHK-014-v1.md | 未检查 |
 | CHK-015 | REQ-002 / AST-002、AST-003、AST-004、AST-005、AST-006 / TASK-010 | 静态 | 资产预算、原视角与正交输入、输出路径、角色和任务依赖齐全 | 未测 | evidence/reviews/CHK-015-v1.md | 未检查 |
+| CHK-016 | REQ-006 / 场景级 / TASK-009 | 构建启动 | macOS Apple Silicon构建成功，从SakuraTown入口启动，角色/花瓣/碰撞/相机正常，材质与Shader无缺失 | 未测 | evidence/reviews/CHK-016-v1.md | 未检查 |
 
 修复项：未开展检查。建筑内部、二维瓦片、自由旋转镜头不适用，依据规格范围。

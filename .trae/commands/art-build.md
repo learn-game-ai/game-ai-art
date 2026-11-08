@@ -1,5 +1,5 @@
 ---
-description: 搭建 Godot 组件和场景雏形并扩展已确认布局
+description: 搭建 Unity Prefab 和场景雏形并扩展已确认布局
 ---
 
 先读取共享规则：`.trae/rules/art-sdd.md`（路径以工作区根目录为准）。

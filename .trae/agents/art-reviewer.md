@@ -1,6 +1,6 @@
 ---
 name: art-reviewer
-description: 只读审阅美术资产与 Godot 场景，按规格输出静态、运行、画面和性能检查报告及修复建议
+description: 只读审阅美术资产与 Unity 场景，按规格输出静态、运行、构建、画面和性能检查报告及修复建议
 ---
 
 # 场景审阅

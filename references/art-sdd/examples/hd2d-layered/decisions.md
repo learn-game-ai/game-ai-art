@@ -6,11 +6,11 @@
 | --- | --- | --- | --- | --- |
 | G1 规格与参考图 | v1 | spec.md、references/AST-001_forest_v1.png、CHK-001 报告 | 未确认 | — |
 | G2 代表资产样件 | v1 | AST-002/AST-003 v1、CHK-002/CHK-003 报告、TASK-003 批量范围 | 未确认 | — |
-| G3 场景雏形 | v1 | godot/ 雏形、LAY-001 v1、CHK-006/CHK-007 报告 | 未确认 | — |
+| G3 场景雏形 | v1 | unity/Assets/Scenes/ForestPath.unity 雏形、LAY-001 v1、CHK-006/CHK-007 报告 | 未确认 | — |
 
 | DEC | 日期 | 问题与选择 | 理由 | 影响 REQ / AST / TASK | 依据 |
 | --- | --- | --- | --- | --- | --- |
-| DEC-001 | 示例设计，无实际日期 | 选择纯 Godot 2D 与32px瓦片 | 用少量资源展示分层、网格和二维碰撞 | REQ-002、REQ-003 / AST-002、AST-003 / TASK-002、TASK-004 | 本示例选值，不代表用户确认 |
+| DEC-001 | 示例设计，无实际日期 | 选择 Unity URP 2D、32px瓦片与PPU=32 | 用少量资源展示分层、网格和二维碰撞，单格对应1单位 | REQ-002、REQ-003 / AST-002、AST-003 / TASK-002、TASK-004 | 本示例选值，不代表用户确认 |
 
 实际变更：无。
 

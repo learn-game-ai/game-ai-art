@@ -13,3 +13,5 @@
 代表样件为 AST-002 图层与 AST-003 瓦片：覆盖透明分层、色板、像素密度和循环接缝。G2 通过后制作树桩与角色。
 
 实际交付索引：无。来源：示例计划为按规格原创生成；制作时记录实际工具、输入和使用范围。
+
+预期导入映射：AST-002…AST-005 进入 `unity/Assets/Art/<AST-ID>/`，统一 PPU=32；图层/摆件为 Single，瓦片/角色为 Multiple。Prefab 位于 `unity/Assets/Prefabs/`，使用场景为 `unity/Assets/Scenes/ForestPath.unity`；全部尚未导入，`.meta` 待编辑器生成。

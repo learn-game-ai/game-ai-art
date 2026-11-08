@@ -1,6 +1,6 @@
 ---
 name: art-interaction
-description: 实现 Godot 场景交互；接入粒子、角色动画、WASD 移动、碰撞或跟随相机时使用，检查首帧和缩放联动
+description: 实现 Unity 场景交互；接入粒子、Animator、WASD 移动、碰撞或跟随相机时使用，检查首帧和缩放联动
 ---
 
 # 粒子、角色与相机
@@ -13,17 +13,17 @@ description: 实现 Godot 场景交互；接入粒子、角色动画、WASD 移�
 
 ## 执行
 
-1. 读取现有输入映射、角色与相机实现，按规格补齐所需能力。
-2. 粒子使用对应的 2D/3D 节点，暴露规格要求的参数：发射范围、下落速度、方向、重力、数量、位置随机、重力方向、大小、随机大小、寿命、速度随机。具体映射注明单位和实现，避免混淆方向与加速度。
-3. 设置预热，使进入场景的首帧达到要求的密度；寿命与下落范围匹配，控制地面以下残留。实测首帧和稳定期，不仅检查参数存在。
-4. 按帧表建立待机/移动等动画。四方向必须有明确行映射；斜向输入定义取向优先级，归一化移动向量避免斜向更快。
-5. 2D 使用 `CharacterBody2D` 与二维碰撞；3D 按需要使用 `CharacterBody3D` 搭配三维角色或精灵立牌。WASD 映射到规格指定平面。
-6. 暴露移动速度和以脚底中心为基准的角色缩放；视觉、碰撞尺寸和必要偏移联动。检查建筑、边界与狭窄通路。
-7. 配置正确的 `Camera2D` 或 `Camera3D` 活动相机、跟随目标、偏移、平滑与边界；维持确认镜头参数，分别检查静止、移动与转向。
+1. 读取输入方案与当前包版本；Input System 使用 Input Actions、绑定和正确的启用/停用生命周期，已有 Input Manager 项目沿用轴映射，核对 Player Settings 的 Active Input Handling。
+2. 使用 Particle System 的 Main、Emission、Shape、Velocity/Force over Lifetime、Renderer 模块，映射发射范围、速率/最大数量、速度、重力、大小、寿命与随机。注明 local/world 模拟空间、单位与材质，二维粒子核对排序，不能把最大数量当作稳定存活数。
+3. 循环系统可用 Prewarm；需要准确预热时，在首次可见渲染前执行受控 Simulate，再 Play，避免重复预热。以发射速率×寿命估算稳定数量，实测首帧与稳定期、地面下残留。
+4. 按帧表创建 AnimationClip 和 Animator Controller，SpriteRenderer 播放方向与动作；斜向取向有明确优先级，移动输入限制最大模长为1。需要模型骨骼动画时明确 Rig、Avatar 和 Root Motion 方案。
+5. 2D 使用 Rigidbody2D 与 Collider2D，按俯视/侧视需求设置重力与约束，在 FixedUpdate 更新物理移动；3D 在 CharacterController.Move 或 Rigidbody 方案中择一，处理重力和接地，避免同时写 Transform 与物理位置。WASD 映射到规格平面与单位。
+6. 参数控制 Visual 缩放及 Collider 的尺寸、中心，保持脚底基准；相应核对 CharacterController 的 stepOffset、skinWidth 或 Rigidbody 约束。测试建筑、边界和狭窄通路。
+7. Camera 在 LateUpdate 跟随，或使用已登记版本的 Cinemachine；设置目标、偏移、阻尼、边界与活动相机。按可见视口限制相机位置，维持确认投影；检查物理插值与跟随抖动。
 
 ## 输出
 
-粒子、角色和相机组件及接入场景、参数与动作映射说明、首帧/操作/碰撞/镜头证据。
+粒子、角色和相机 Prefab、C# 脚本、Input Actions 或既有输入配置、动画资源及接入 Scene，参数与动作映射说明、首帧/操作/碰撞/镜头证据。
 
 ## 专业检查
 

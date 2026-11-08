@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | G1 规格与参考图 | v1 | spec.md、AST-001 v1、CHK-001报告 | 未确认 | — |
 | G2 代表资产样件 | v1 | AST-002/AST-004 v1、CHK-003/CHK-004报告、TASK-004/TASK-011范围 | 未确认 | — |
-| G3 场景雏形 | v1 | godot/雏形、LAY-001 v1、CHK-006/CHK-007报告 | 未确认 | — |
+| G3 场景雏形 | v1 | unity/Assets/Scenes/SakuraTown.unity雏形、LAY-001 v1、CHK-006/CHK-007报告 | 未确认 | — |
 
 | DEC | 日期 | 问题与选择 | 理由 | 影响 REQ / AST / TASK | 依据 |
 | --- | --- | --- | --- | --- | --- |

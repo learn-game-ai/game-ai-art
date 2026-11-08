@@ -1,6 +1,6 @@
 # 美术场景 SDD 流程包
 
-从规格、参考图到可验收场景，覆盖教程的 HD-2D 与 HD-3D 路线。先确认视觉方向，再确认代表资产，最后确认场景雏形；后续制作按已确认规格推进。
+从规格、参考图到可验收的 Unity 场景，覆盖 HD-2D 与 HD-3D 路线。先确认视觉方向，再确认代表资产，最后确认场景雏形；后续制作按已确认规格推进。
 
 ## 开始使用
 
@@ -8,19 +8,19 @@
 2. 输入场景目标，例如：
 
    ```text
-   /art-start sakura-town 制作可漫游的日式小镇，HD-3D，Godot 4；先确定镜头、设备预算与参考图。
+   /art-start sakura-town 制作可漫游的日式小镇，HD-3D，Unity 6 LTS 与 URP；先确定镜头、设备预算与参考图。
    ```
 
    或：
 
    ```text
-   /art-start forest-path 制作横向探索的 HD-2D 森林小径，使用二维分层、瓦片与四方向角色。
+   /art-start forest-path 用 Unity URP 2D 制作横向探索的 HD-2D 森林小径，使用二维分层、瓦片与四方向角色。
    ```
 
-3. 工作单元默认建立在 `scenes/<scene-id>/`。流程会补齐规格，制作参考图并准备 G1 审阅材料。
+3. 工作单元默认建立在 `scenes/<scene-id>/`，Unity 工程位于其 `unity/`。流程会补齐规格，制作参考图并准备 G1 审阅材料。
 4. 用 `/art-status <scene-id>` 查看阶段与下一步；继续时使用 `/art-start <scene-id>`。
 
-本包仅包含流程配置、模板和填写示例。首次制作时核实当前会话可用的图像生成、Blender 和 Godot 能力，并记录实际引擎版本与渲染器。
+本包包含流程配置、模板和填写示例。首次制作时核实图像生成、Blender、Unity Editor 与目标平台 Build Support，并登记准确 Editor 版本、管线、Renderer 和包版本。Unity 工程与 Player 在实际制作任务中生成。
 
 配置位于项目 `.trae/`。当前会话新增的配置可能需要新会话或重新打开项目才能识别；若命令或 Skill 尚未显示，可直接要求内置 Agent 读取 `.trae/commands/art-start.md`。调度方式见 [统筹技能](../../.trae/skills/art-sdd-workflow/SKILL.md)。
 
@@ -55,6 +55,6 @@
 
 ## 迁移
 
-一起复制 `.trae/` 中本流程的规则、命令、角色、技能和说明，以及 `references/art-sdd/` 配套资料。迁移正在制作的项目时，再携带对应 `scenes/<scene-id>/` 和外置 Godot 工程。目标已有配置时合并对应文件，并在场景规格中更新工程路径。
+一起复制 `.trae/` 中本流程的规则、命令、角色、技能和说明，以及 `references/art-sdd/` 配套资料。迁移正在制作的项目时，再携带对应 `scenes/<scene-id>/` 和外置 Unity 工程，工程文件范围按 [共享规则](../../.trae/rules/art-sdd.md#unity-工程契约)。目标已有配置时合并对应文件，并在场景规格中更新工程路径。
 
-黏土技能可独立迁移，具体复制范围见 [技能接入说明](../../.trae/skills/godot-clay-render-options/SKILL.md)。教程和大型源素材可按需携带，出处保留在 [来源与调整](source-notes.md)。
+黏土技能可单独复制 `unity-clay-render-options/` 目录（包含参数参考）到目标项目技能目录，按 [技能说明](../../.trae/skills/unity-clay-render-options/SKILL.md) 实现并验证。教程和大型源素材可按需携带，出处保留在 [来源与调整](source-notes.md)。

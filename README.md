@@ -1,6 +1,6 @@
 # game-art-sdd
 
-面向 TRAE 的游戏美术场景制作流程，覆盖 HD-2D 与 HD-3D，从规格、参考图到资产、Godot 场景与验收。
+面向 TRAE 的游戏美术场景制作流程，覆盖 HD-2D 与 HD-3D，从规格、参考图到资产、Unity 场景、构建与验收。
 
 - [开始使用](references/art-sdd/README.md)：命令、流程和示例。
 - [配置导航](.trae/documents/README.md)：commands、agents、skills、rules、documents 的分工。
@@ -9,7 +9,7 @@
 在 TRAE 打开本仓库，输入：
 
 ```text
-/art-start sakura-town 制作 HD-3D 日式小镇，先确定镜头和参考图
+/art-start sakura-town 使用 Unity 6 LTS 与 URP 制作 HD-3D 日式小镇，先确定镜头和参考图
 ```
 
-新场景保存在 `scenes/<scene-id>/`；教程、模板与填写示例位于 `references/`。
+新场景保存在 `scenes/<scene-id>/`，Unity 工程默认位于其 `unity/` 目录；教程、模板与填写示例位于 `references/`。

@@ -19,14 +19,15 @@
 - [完整流程](../../references/art-sdd/workflow.md)：供人阅读的阶段说明。
 - [记录模板](../../references/art-sdd/templates/)和[填写示例](../../references/art-sdd/examples/)：场景数据结构。
 - [来源与调整](../../references/art-sdd/source-notes.md)：教程来源和参数化说明。
-- [黏土组件技能](../skills/godot-clay-render-options/SKILL.md)：可单独复用的专项能力，包含参考和源码快照。
+- [Unity 组装技能](../skills/art-unity-assembly/SKILL.md)：资源导入、Prefab、二维/三维组装与场景雏形。
+- [Unity 黏土组件技能](../skills/unity-clay-render-options/SKILL.md)：六项材质参数的实现和验证规范，可单独使用。
 
-## 本轮整理
+## Unity 流程维护
 
-保留 9 个命令、7 个角色和 11 个技能的名称。修复旧 `sdd/` 路径，资料沿用现有 `references/`；新场景按制作规则建立在 `scenes/`，已有工作单元继续使用登记路径。
+保留 9 个命令和 7 个角色的名称；11 个技能中，组装与黏土专项改为 `art-unity-assembly`、`unity-clay-render-options`。引擎、目录、GUID、资源格式和交付约定集中在 [Unity 工程契约](../rules/art-sdd.md#unity-工程契约)。
 
-旧实施计划保留为历史资料。共同契约归入规则；命令只选入口，角色只定义职责，技能保留执行方法。黏土技能独立使用时不要求建立场景工作单元。
+模板和两套示例覆盖 Unity 环境、入口场景、包版本、构建与启动证据；二维示例用 PPU 换算尺寸、速度和正交镜头，三维示例默认 FBX。Unity 黏土技能提供新组件规范，当前没有附带已验证的 Unity 组件源码。
 
-静态验证已通过：配置 frontmatter 与命名、命令路由、65 处本地链接、工作区路径、两套示例的编号关联与任务依赖。黏土源码及参考文件与源副本一致，历史计划正文完整保留。
+原始教程、Godot 技能源码保留在 `references/教程资源/`，首次实施计划保留在 `archive/`，均用于来源追溯，不参与当前制作路由。
 
-验证范围为文件和流程定义，未验证 TRAE 新会话加载或 Godot 实际运行。
+维护时验证 frontmatter、命名、引用、命令路由与示例关联。文件检查不能替代 TRAE 新会话加载、Unity 导入、运行或构建验证。
