@@ -8,7 +8,7 @@
 2. 输入场景目标，例如：
 
    ```text
-   /art-start sakura-town 制作可漫游的日式小镇，HD-3D，Unity 6 LTS 与 URP；先确定镜头、设备预算与参考图。
+   /art-start sakura-town 制作可漫游的日式小镇，HD-3D，Unity 2021 LTS 与 URP；先确定镜头、设备预算与参考图。
    ```
 
    或：

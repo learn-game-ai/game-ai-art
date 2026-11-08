@@ -22,7 +22,7 @@ alwaysApply: false
 
 ## Unity 工程契约
 
-- 新工程默认采用 Unity 6 LTS 与 URP，制作前核实可用 Editor 并登记准确补丁版本；已有工程沿用其版本和渲染管线。规格同时记录 URP/HDRP/Built-in、Renderer（2D/Universal 等）、图形 API、色彩空间、目标平台与包版本，升级按变更流程处理。
+- 新工程默认采用 Unity 2021 LTS 与 URP，制作前核实可用 Editor 并登记准确补丁版本；已有工程沿用其版本和渲染管线。规格同时记录 URP/HDRP/Built-in、Renderer（2D/Universal 等）、图形 API、色彩空间、目标平台与包版本，升级按变更流程处理。
 - 工程交付包含 `Assets/` 及其 `.meta`、`Packages/manifest.json`、`Packages/packages-lock.json` 和 `ProjectSettings/`；保留 GUID，通过 Unity 编辑器移动已导入资产，文件系统移动时一并移动 `.meta`。`Library/`、`Temp/`、`Logs/`、`obj/` 为生成缓存，不作源资产交付。
 - 工程内按 `Assets/Art/`、`Assets/Prefabs/`、`Assets/Scenes/`、`Assets/Scripts/`、`Assets/Settings/` 组织新内容，已有工程按原结构。规格登记入口 `.unity` 场景、构建场景列表或 Build Profile、启动方式和构建产物路径；修改共享 Scene、Prefab、包清单和 ProjectSettings 均纳入任务可写范围。
 - 三维采用米制、Y 向上，明确模型正面与 Unity Z 轴的对应；二维使用 XY 平面和统一 Pixels Per Unit（PPU），由 `像素 / PPU` 换算场景单位、速度、碰撞与相机范围。场景根对象保持单位缩放，视觉缩放与物理尺寸的联动由组件实现。

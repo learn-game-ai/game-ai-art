@@ -8,7 +8,7 @@
 | 用途与体验 | 四方向角色在森林小径中横向探索，前后景产生缓慢视差 |
 | 路线 / 组件体系 | HD-2D / Unity 2D，俯视偏侧面的 XY 平面移动 |
 | 工作单元 / 工程 | 预期 scenes/forest-path/ / unity/ |
-| Editor / 管线 / Renderer | 示例目标 Unity 6 LTS / URP / 2D Renderer；准确 Editor 补丁与 URP 版本在初始化前登记 |
+| Editor / 管线 / Renderer | 示例目标 Unity 2021 LTS / URP / 2D Renderer；准确 Editor 补丁与 URP 版本在初始化前登记 |
 | 包与输入方案 | Input System、2D Sprite、2D Tilemap；实际包 ID/版本在初始化时写入包清单并锁定 |
 | 图形 API / 色彩空间 | Metal / Linear |
 | 入口与构建 | 预期 Assets/Scenes/ForestPath.unity；加入构建场景列表，macOS Apple Silicon Player，输出工作单元 builds/macos/ForestPath.app，启动后 WASD 操作 |

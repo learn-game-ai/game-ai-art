@@ -33,7 +33,7 @@
 
 执行时按规格中登记的 Editor 与包版本选择对应文档，具体版本与本机能力以实际核实为准：
 
-- [Unity 6 手册](https://docs.unity3d.com/6000.0/Documentation/Manual/UnityManual.html)：资产导入、Prefab、2D/3D 物理、构建与 Profiler。
+- [Unity 2021 手册](https://docs.unity3d.com/2021.3/Documentation/Manual/UnityManual.html)：资产导入、Prefab、2D/3D 物理、构建与 Profiler。
 - [Unity 包文档](https://docs.unity3d.com/Manual/PackagesList.html)：URP、Input System、Cinemachine 等实际安装版本。
 - [BuildPipeline.BuildPlayer](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/BuildPipeline.BuildPlayer.html)：自动构建入口与结果检查。
 

@@ -8,7 +8,7 @@
 | 用途与体验 | 固定斜俯视镜头下，角色沿樱花街道四向漫游 |
 | 路线 / 组件体系 | HD-3D / Unity 3D；角色使用三维场景中的精灵立牌 |
 | 工作单元 / 工程 | 预期 scenes/sakura-town/ / unity/ |
-| Editor / 管线 / Renderer | 示例目标 Unity 6 LTS / URP / Universal Renderer（Forward）；准确 Editor 补丁与 URP 版本在初始化前登记 |
+| Editor / 管线 / Renderer | 示例目标 Unity 2021 LTS / URP / Universal Renderer（Forward）；准确 Editor 补丁与 URP 版本在初始化前登记 |
 | 包与输入方案 | Input System；实际包 ID/版本在初始化时写入包清单并锁定，相机用脚本跟随 |
 | 图形 API / 色彩空间 | Metal / Linear |
 | 入口与构建 | 预期 Assets/Scenes/SakuraTown.unity；加入构建场景列表，macOS Apple Silicon Player，输出工作单元 builds/macos/SakuraTown.app，启动后 WASD 操作 |
