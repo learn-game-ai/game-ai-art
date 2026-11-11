@@ -10,6 +10,7 @@
 
 ```text
 /art-start sakura-town 使用 Unity 2021 LTS 与 URP 制作 HD-3D 日式小镇，先确定镜头和参考图
+/art-start hamlet-farm 使用 Unity 2021 LTS URP渲染；参考王者荣耀农场玩法，制作Q版卡通的农场，先确定镜头和参考图
 ```
 
 新场景保存在 `scenes/<scene-id>/`，Unity 工程默认位于其 `unity/` 目录；教程、模板与填写示例位于 `references/`。
