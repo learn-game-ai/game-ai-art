@@ -14,7 +14,7 @@ description: 按规格审阅美术资产与 Unity 工程；阶段审阅、最终
 ## 执行
 
 1. 将每项 CHK 对齐 REQ/AST/TASK，确认被审阅文件及其版本。找出缺失检查项并在报告中建议补齐。
-2. **静态**：核对尺寸、通道、tris、材质槽、Prefab 依赖、`.meta`/GUID、包锁文件、入口场景和构建配置。报告计数方法和工具。
+2. **静态**：按共享规则逐项核对正式记录的模板结构、字段覆盖及摘要与详情的一致性；核对尺寸、通道、tris、材质槽、Prefab 依赖、`.meta`/GUID、包锁文件、入口场景和构建配置。报告计数方法和工具。
 3. **引擎导入/运行**：用登记的 Editor 在审阅副本导入、编译 C#、打开入口 Scene 并进入 Play Mode；检查 Console、Missing Script/Reference、资源重导入、碰撞、角色/粒子/相机。
 4. **目标平台构建/启动**：按规格的 Build Profile 或构建场景列表生成 Player，保存 BuildReport/日志，在目标环境启动并操作。自动构建使用项目实际存在的静态 Editor 方法（BuildPipeline.BuildPlayer），核对返回结果与退出码；batchmode 编译通过不等于构建成功。
 5. **实际画面对照**：同镜头比较参考、样件、布局基准与 Player；使用截图/录屏说明差异及位置，核对 Game 视图与 Player 的效果一致性。
