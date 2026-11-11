@@ -1,6 +1,6 @@
 # 美术场景 SDD 流程包
 
-从规格、参考图到可验收的 Unity 场景，覆盖 HD-2D 与 HD-3D 路线。先确认视觉方向，再确认代表资产，最后确认场景雏形；后续制作按已确认规格推进。
+从规格、参考图到可验收的 Unity 场景，覆盖 HD-2D 与 HD-3D 路线。先确认规格，再生成并确认参考图，随后确认代表资产和场景雏形；后续制作按已确认规格推进。
 
 ## 开始使用
 
@@ -8,7 +8,7 @@
 2. 输入场景目标，例如：
 
    ```text
-   /art-start sakura-town 制作可漫游的日式小镇，HD-3D，Unity 2021 LTS 与 URP；先确定镜头、设备预算与参考图。
+   /art-start sakura-town 制作可漫游的日式小镇，HD-3D，Unity 2021 LTS 与 URP；先编写镜头、设备预算等规格，确认后制作参考图。
    ```
 
    或：
@@ -17,8 +17,9 @@
    /art-start forest-path 用 Unity URP 2D 制作横向探索的 HD-2D 森林小径，使用二维分层、瓦片与四方向角色。
    ```
 
-3. 工作单元默认建立在 `scenes/<scene-id>/`，Unity 工程位于其 `unity/`。流程会补齐规格，制作参考图并准备 G1 审阅材料。
-4. 用 `/art-status <scene-id>` 查看阶段与下一步；继续时使用 `/art-start <scene-id>`。
+3. 工作单元默认建立在 `scenes/<scene-id>/`，Unity 工程位于其 `unity/`。流程先补齐规格并提交 G0 审阅，等待用户确认。
+4. 确认规格后，流程生成参考图并准备 G1 审阅材料；也可用 `/art-reference <scene-id>` 指定参考图阶段。
+5. 用 `/art-status <scene-id>` 查看阶段与下一步；继续时使用 `/art-start <scene-id>`。
 
 本包包含流程配置、模板和填写示例。首次制作时核实图像生成、Blender、Unity Editor 与目标平台 Build Support，并登记准确 Editor 版本、管线、Renderer 和包版本。Unity 工程与 Player 在实际制作任务中生成。
 
@@ -29,7 +30,7 @@
 | 命令 | 用途 |
 | --- | --- |
 | `/art-start <id>` | 新建、恢复并推进流程 |
-| `/art-reference <id>` | 规格对应的参考图与 G1 |
+| `/art-reference <id>` | 按已确认规格制作参考图并准备 G1 |
 | `/art-assets <id>` | 拆解、样件、G2 和批量资产 |
 | `/art-build <id>` | 组件、雏形、G3 和完整布局 |
 | `/art-lookdev <id>` | 材质、灯光、二维调色与后期 |
