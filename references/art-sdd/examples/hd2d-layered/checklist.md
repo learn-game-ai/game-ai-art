@@ -4,19 +4,20 @@
 
 | CHK | REQ / AST / TASK | 检查方式 | 预期与阈值 | 实测 / 环境 | 预期证据 | 结论 |
 | --- | --- | --- | --- | --- | --- | --- |
-| CHK-001 | REQ-001 / AST-001 / TASK-001 | 画面对照 | 固定镜头下远景与小径位置符合规格，角色可辨 | 未测 | evidence/reviews/CHK-001-v1.md | 未检查 |
-| CHK-002 | REQ-002 / AST-002、AST-003 / TASK-002 | 静态 | 图层2560×720，瓦片256×256且8×8，Alpha正确 | 未测 | evidence/reviews/CHK-002-v1.md | 未检查 |
-| CHK-003 | REQ-002 / AST-002、AST-003 / TASK-002 | 画面对照 | 深浅底无白边，2×2拼接无断边，样件配色与参考一致 | 未测 | evidence/reviews/CHK-003-v1.md | 未检查 |
-| CHK-004 | REQ-002 / AST-004、AST-005 / TASK-003 | 静态 | 摆件96×96，精灵192×256且3×4帧，方向表完整 | 未测 | evidence/reviews/CHK-004-v1.md | 未检查 |
-| CHK-005 | REQ-002 / AST-004、AST-005 / TASK-003 | 画面对照 | Alpha边缘干净，帧脚底漂移≤1px，色板匹配样件 | 未测 | evidence/reviews/CHK-005-v1.md | 未检查 |
-| CHK-006 | REQ-003 / AST-003、AST-005 / TASK-004 | 引擎运行 | Unity导入与C#编译无错误，Prefab无丢失引用，Play Mode测试角色不穿透，净通路≥96px=3单位 | 未测 | evidence/reviews/CHK-006-v1.md | 未检查 |
-| CHK-007 | REQ-003 / AST-002、AST-003 / TASK-004 | 画面对照 | LAY-001 v1比例正确，视差滚动无空边 | 未测 | evidence/reviews/CHK-007-v1.md | 未检查 |
-| CHK-008 | REQ-003 / AST-002、AST-003、AST-004 / TASK-005 | 引擎运行 | 全程2560px可通行，最大25摆件不封路，视差边缘连续 | 未测 | evidence/reviews/CHK-008-v1.md | 未检查 |
-| CHK-009 | REQ-004 / AST-002 / TASK-006 | 画面对照 | 三层明暗关系符合参考，Point过滤清晰，Game视图与Player相同镜头效果一致 | 未测 | evidence/reviews/CHK-009-v1.md | 未检查 |
-| CHK-010 | REQ-005 / AST-005 / TASK-007 | 引擎运行 | 四方向与斜向160px/s=5单位/s，0.75/1/1.5倍缩放碰撞同步，相机中心X限于20…60且不露空边 | 未测 | evidence/reviews/CHK-010-v1.md | 未检查 |
-| CHK-011 | REQ-006 / 场景级 / TASK-008 | 设备性能 | macOS Player，M1 8GB、1280×720、800瓦片+25摆件+1角色，预热10秒采样60秒，P95≤16.7ms，纹理≤32MiB | 未测 | evidence/reviews/CHK-011-v1.md | 未检查 |
-| CHK-012 | REQ-006 / 场景级 / TASK-008 | 静态 | Unity工程Assets及.meta、Packages锁定文件、ProjectSettings、入口Scene、Player、操作说明和证据齐全，确认版本有效 | 未测 | evidence/reviews/CHK-012-v1.md | 未检查 |
-| CHK-013 | REQ-002 / AST-002、AST-003、AST-004、AST-005 / TASK-009 | 静态 | 资产尺寸、输入输出、样件范围、负责角色与任务依赖齐全 | 未测 | evidence/reviews/CHK-013-v1.md | 未检查 |
-| CHK-014 | REQ-006 / 场景级 / TASK-008 | 构建启动 | macOS Apple Silicon构建成功，从ForestPath入口启动，WASD/碰撞/相机正常，无脚本或资源错误 | 未测 | evidence/reviews/CHK-014-v1.md | 未检查 |
+| CHK-001 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 / TASK-001 | 静态 | 范围、Unity环境、镜头、PPU、资源与设备预算、交互和各REQ验收标准齐全，待明确项说明影响 | 未测 | evidence/reviews/CHK-001-v1.md | 未检查 |
+| CHK-002 | REQ-001 / AST-001 / TASK-002 | 画面对照 | 固定镜头下远景与小径位置符合规格，角色可辨 | 未测 | evidence/reviews/CHK-002-v1.md | 未检查 |
+| CHK-003 | REQ-002 / AST-002、AST-003、AST-004、AST-005 / TASK-003 | 静态 | 资产尺寸、输入输出、样件范围、负责角色与任务依赖齐全 | 未测 | evidence/reviews/CHK-003-v1.md | 未检查 |
+| CHK-004 | REQ-002 / AST-002、AST-003 / TASK-004 | 静态 | 图层2560×720，瓦片256×256且8×8，Alpha正确 | 未测 | evidence/reviews/CHK-004-v1.md | 未检查 |
+| CHK-005 | REQ-002 / AST-002、AST-003 / TASK-004 | 画面对照 | 深浅底无白边，2×2拼接无断边，样件配色与参考一致 | 未测 | evidence/reviews/CHK-005-v1.md | 未检查 |
+| CHK-006 | REQ-002 / AST-004、AST-005 / TASK-005 | 静态 | 摆件96×96，精灵192×256且3×4帧，方向表完整 | 未测 | evidence/reviews/CHK-006-v1.md | 未检查 |
+| CHK-007 | REQ-002 / AST-004、AST-005 / TASK-005 | 画面对照 | Alpha边缘干净，帧脚底漂移≤1px，色板匹配样件 | 未测 | evidence/reviews/CHK-007-v1.md | 未检查 |
+| CHK-008 | REQ-003 / AST-003、AST-005 / TASK-006 | 引擎运行 | Unity导入与C#编译无错误，Prefab无丢失引用，Play Mode测试角色不穿透，净通路≥96px=3单位 | 未测 | evidence/reviews/CHK-008-v1.md | 未检查 |
+| CHK-009 | REQ-003 / AST-002、AST-003 / TASK-006 | 画面对照 | LAY-001 v1比例正确，视差滚动无空边 | 未测 | evidence/reviews/CHK-009-v1.md | 未检查 |
+| CHK-010 | REQ-003 / AST-002、AST-003、AST-004 / TASK-007 | 引擎运行 | 全程2560px可通行，最大25摆件不封路，视差边缘连续 | 未测 | evidence/reviews/CHK-010-v1.md | 未检查 |
+| CHK-011 | REQ-004 / AST-002 / TASK-008 | 画面对照 | 三层明暗关系符合参考，Point过滤清晰，Game视图与Player相同镜头效果一致 | 未测 | evidence/reviews/CHK-011-v1.md | 未检查 |
+| CHK-012 | REQ-005 / AST-005 / TASK-009 | 引擎运行 | 四方向与斜向160px/s=5单位/s，0.75/1/1.5倍缩放碰撞同步，相机中心X限于20…60且不露空边 | 未测 | evidence/reviews/CHK-012-v1.md | 未检查 |
+| CHK-013 | REQ-006 / 场景级 / TASK-010 | 构建启动 | macOS Apple Silicon构建成功，从ForestPath入口启动，WASD/碰撞/相机正常，无脚本或资源错误 | 未测 | evidence/reviews/CHK-013-v1.md | 未检查 |
+| CHK-014 | REQ-006 / 场景级 / TASK-010 | 设备性能 | macOS Player，M1 8GB、1280×720、800瓦片+25摆件+1角色，预热10秒采样60秒，P95≤16.7ms，纹理≤32MiB | 未测 | evidence/reviews/CHK-014-v1.md | 未检查 |
+| CHK-015 | REQ-006 / 场景级 / TASK-010 | 静态 | Unity工程Assets及.meta、Packages锁定文件、ProjectSettings、入口Scene、Player、操作说明和证据齐全，确认版本有效 | 未测 | evidence/reviews/CHK-015-v1.md | 未检查 |
 
 修复项：尚无实际检查，不预填缺陷。粒子和3D检查不适用，依据规格明确排除范围。
