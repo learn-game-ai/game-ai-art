@@ -62,6 +62,6 @@ Sorting Layer 使用 Far、Mid、World；World 内按脚底 Y 排序，角色与
 
 Prefab 参数为贴图、缩放、九点锚点和碰撞形状。角色使用 Rigidbody2D（重力0、冻结旋转）与 BoxCollider2D；基准碰撞20×12px，即0.625×0.375单位，中心在脚底上方0.1875单位，缩放时尺寸与 offset 同步。Input System 的 Move 动作绑定 WASD，速度160px/s=5单位/s，W 向+Y；角色与世界碰撞，摆件可配置阻挡。Camera 仅跟随 X，指数平滑响应5/s，按上述视口范围限位。不启用粒子与景深。
 
-G0/G1/G2/G3 均未确认，见 [decisions.md](decisions.md)。交付预期为 PNG、帧表、Unity 工程、macOS Player、操作说明与检查证据。
+G0/G1/G2/G3/G4 均未确认，见 [decisions.md](decisions.md)。交付预期为 PNG、帧表、Unity 工程、macOS Player、操作说明与检查证据。
 
 待明确项：实际制作前核实工具、Editor 补丁版本、包 ID/版本与目标设备；以上数值为示例选值，不代表用户决定。

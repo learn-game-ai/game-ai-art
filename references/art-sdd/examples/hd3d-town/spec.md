@@ -65,6 +65,6 @@ Prefab暴露资源、缩放、锚点、碰撞和模型投影；房屋4×3×3m（
 
 Particle System花瓣发射范围为相机可见区上方12×8m、高度4.8…5.2m，世界空间模拟；Rate over Time=30/s，Max Particles=120，寿命4秒，预热4秒。下落速度1.2m/s，Gravity Modifier=0，横向速度0.2m/s，速度随机±0.1m/s，位置随机，大小0.06m、随机±25%；启动前Simulate一次再Play。检查首帧密度与地面下残留，按结果调整发射高度与寿命。上述为起始参数，验收以REQ-005为准。
 
-相机保持投影与偏移跟随角色，平滑响应5/s，目标限制在场景边界内；实际可见区域通过雏形确认。G0/G1/G2/G3 未确认，见 [decisions.md](decisions.md)。
+相机保持投影与偏移跟随角色，平滑响应5/s，目标限制在场景边界内；实际可见区域通过雏形确认。G0/G1/G2/G3/G4 未确认，见 [decisions.md](decisions.md)。
 
 预期交付：资源源文件、FBX/PNG、Unity工程、macOS Player、参数和操作说明、证据。待明确项为实际工具、Editor补丁、包ID/版本与设备；示例参数不代表用户决定。

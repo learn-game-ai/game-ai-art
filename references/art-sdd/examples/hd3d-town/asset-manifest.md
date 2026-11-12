@@ -11,7 +11,7 @@
 | AST-005 | 角色 / 精灵 | REQ-002、REQ-005 | 1 | AST-001 v1，待制作 | assets/AST-005/AST-005_hero_v1.png、frames-v1.md | 帧64×96px，显示高1.6m | 3×4帧，整图192×384 | art-image-artist | v1 | 待开始 | 未检查 |
 | AST-006 | 花瓣 / 粒子贴图 | REQ-002、REQ-005 | 最多120粒子 | AST-001 v1，待制作 | assets/AST-006/AST-006_petal_v1.png | 64×64px，显示0.06m | RGBA | art-image-artist | v1 | 待开始 | 未检查 |
 
-代表样件：AST-002 房屋与 AST-004 树，覆盖硬表面、窗灯材质命名、植被材质和360°外部结构。G2 后制作地面、角色、花瓣并复用样件实例。
+代表样件：AST-002 房屋与 AST-004 树，覆盖硬表面、窗灯材质命名、植被材质和360°外部结构。G3 后制作地面、角色、花瓣并复用样件实例。
 
 预期导入映射：AST-002…AST-006 进入 `unity/Assets/Art/<AST-ID>/`；模型FBX核对米制尺度与URP材质映射，角色Sprite PPU=60、脚底Pivot，花瓣为粒子贴图。Prefab位于 `unity/Assets/Prefabs/`，使用场景为 `unity/Assets/Scenes/SakuraTown.unity`；全部尚未导入，`.meta` 待编辑器生成。
 
