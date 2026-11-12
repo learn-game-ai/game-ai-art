@@ -18,7 +18,7 @@
    ```
 
 3. 工作单元默认建立在 `scenes/<scene-id>/`，Unity 工程位于其 `unity/`。流程先补齐规格并提交 G0 审阅，等待用户确认。
-4. 确认规格后，流程编写提示词并提交 G1 人工审核，审核通过后生成参考图并准备 G2 审阅材料；也可用 `/art-reference <scene-id>` 指定参考图阶段。
+4. 确认规格后，流程编写提示词并提交 G1 人工审核，通过后生成平面设计图并提交 G2 人工审核，再生成参考图并准备 G3 审阅材料；也可用 `/art-reference <scene-id>` 指定参考图阶段。
 5. 用 `/art-status <scene-id>` 查看阶段与下一步；继续时使用 `/art-start <scene-id>`。
 
 本包包含流程配置、模板和填写示例。首次制作时核实图像生成、Blender、Unity Editor 与目标平台 Build Support，并登记准确 Editor 版本、管线、Renderer 和包版本。Unity 工程与 Player 在实际制作任务中生成。
@@ -30,9 +30,9 @@
 | 命令 | 用途 |
 | --- | --- |
 | `/art-start <id>` | 新建、恢复并推进流程 |
-| `/art-reference <id>` | 按已确认规格编写提示词，完成 G1 审核后制作参考图并准备 G2 |
-| `/art-assets <id>` | 拆解、样件、G3 和批量资产 |
-| `/art-build <id>` | 组件、雏形、G4 和完整布局 |
+| `/art-reference <id>` | 按已确认规格编写提示词，依次完成 G1 提示词与 G2 平面设计图审核后制作参考图并准备 G3 |
+| `/art-assets <id>` | 拆解、样件、G4 和批量资产 |
+| `/art-build <id>` | 组件、雏形、G5 和完整布局 |
 | `/art-lookdev <id>` | 材质、灯光、二维调色与后期 |
 | `/art-play <id>` | 粒子、角色、碰撞和相机 |
 | `/art-review <id> [阶段]` | 阶段或最终验收 |

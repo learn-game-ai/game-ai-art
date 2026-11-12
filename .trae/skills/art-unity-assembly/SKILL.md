@@ -17,7 +17,7 @@ description: 将资产组装为 Unity 场景；导入资源、制作 Prefab、�
 2. 根据组件体系读取 [二维组装](references/2d.md) 或 [三维组装](references/3d.md)；混合场景分别配置。将代表资源导入 `Assets/Art/<AST-ID>/`，检查 Importer、材质、尺度和 Console。
 3. 为代表资产建立 Prefab 根对象、Visual 子对象和碰撞组件，验证换资源、缩放、Pivot 与实例独立参数。模型 Prefab 外包可编辑 Prefab，差异用 Variant 或明确的实例 Override。
 4. 放置地面、主要地标、角色尺度标尺与活动 Camera，保存入口 Scene。登记对象路径、关键 Transform、布局版本与用户手动调整；保持重开场景后结果一致。
-5. 在 Play Mode 检查比例、遮挡、通路、碰撞与 Game 视图截图，形成 G4 材料；完整布局按有效基准扩展 Prefab 实例。
+5. 在 Play Mode 检查比例、遮挡、通路、碰撞与 Game 视图截图，形成 G5 材料；完整布局按有效基准扩展 Prefab 实例。
 6. 为渲染和交互标明接入 GameObject、组件与序列化字段，配置入口场景的构建列表或 Build Profile；准备后续 Player 构建所需配置。
 
 ## 输出与检查
