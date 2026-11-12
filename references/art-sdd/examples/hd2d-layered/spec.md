@@ -14,7 +14,7 @@
 | 入口与构建 | 预期 Assets/Scenes/ForestPath.unity；加入构建场景列表，macOS Apple Silicon Player，输出工作单元 builds/macos/ForestPath.app，启动后 WASD 操作 |
 | 设备 / 系统 | 示例测试机 Apple M1、8GB、macOS 15；实际项目重新核实 |
 | 输出 / 性能 | 1280×720，目标 60 FPS；预热 10 秒后运行 60 秒，帧耗时 P95 ≤16.7ms |
-| 场景规模 | 2560×720px，5 类资源，最多 25 个摆件实例、1 个角色；制作并发 1 |
+| 场景规模 | 2560×720px，5 类资源，最多 25 个摆件实例、1 个角色 |
 
 ## 视觉与镜头
 
