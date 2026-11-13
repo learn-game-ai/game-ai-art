@@ -10,7 +10,7 @@
 | AST-004 | 树桩 / 摆件 | REQ-002 | 最多25 | AST-001 v1，待制作 | assets/AST-004/AST-004_stump_v1.png | 96×96，下边缘中心 | 透明 PNG | art-image-artist | v1 | 待开始 | 未检查 |
 | AST-005 | 探索者 / 精灵 | REQ-002、REQ-005 | 1 | AST-001 v1，待制作 | assets/AST-005/AST-005_hero_v1.png、frames-v1.md | 192×256，脚底中心 | 3×4帧，单帧64px | art-image-artist | v1 | 待开始 | 未检查 |
 
-代表样件为 AST-002 图层与 AST-003 瓦片：覆盖透明分层、色板、像素密度和循环接缝。G5 通过后制作树桩与角色。
+关键项与 TASK 对应：AST-002/AST-003 涉及透明分层和瓦片连接结构，AST-005 涉及方向帧与脚底锚点组件，对应 P0 拆图 TASK-011 和资产制作 TASK-004/TASK-005；AST-004 树桩为 P1 配套摆件，对应 TASK-012/TASK-013。优先级与排序依据见 tasks.md。
 
 ## 独立提示词与拆图输入
 
