@@ -14,7 +14,7 @@
 | 入口与构建 | 预期 Assets/Scenes/SakuraTown.unity；加入构建场景列表，macOS Apple Silicon Player，输出工作单元 builds/macos/SakuraTown.app，启动后 WASD 操作 |
 | 设备 / 系统 | 示例测试机 Apple M1、8GB、macOS 15；实际制作重新核实 |
 | 输出 / 性能 | 1280×720，目标60 FPS；预热10秒、采样60秒，帧耗时P95≤16.7ms |
-| 场景规模 | 256×256m，4房屋、1地面、6树、1角色、120粒子 |
+| 场景规模 | 24×16m，4房屋、1地面、6树、1角色、120粒子 |
 
 ## 视觉与镜头
 
