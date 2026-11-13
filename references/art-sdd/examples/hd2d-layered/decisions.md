@@ -8,9 +8,9 @@
 | G1 参考图提示词 | v1 | 预期：森林参考提示词 v1、已确认 spec.md、目标镜头与输出尺寸 | 未确认 | — |
 | G2 平面设计图 | v1 | 预期：森林 XY 平面设计图 v1、已审核提示词、图层关系、地标与通路标注、布局与规格对照 | 未确认 | — |
 | G3 场景参考图 | v1 | 已确认 spec.md、已审核平面设计图 v1、references/AST-001_forest_v1.png、CHK-002 报告 | 未确认 | — |
-| G3A 资产规划 | v1 | G3 基准、asset-manifest.md 与独立提示词 v1、尺寸与预算、分层与输出要求、样件范围、CHK-003 报告 | 未确认 | — |
-| G4 代表资产样件 | v1 | AST-002/AST-003 v1、CHK-004/CHK-005 报告、TASK-005 批量范围 | 未确认 | — |
-| G5 场景雏形 | v1 | unity/Assets/Scenes/ForestPath.unity 雏形、LAY-001 v1、CHK-008/CHK-009 报告 | 未确认 | — |
+| G4 资产规划 | v1 | G3 基准、asset-manifest.md 与独立提示词 v1、尺寸与预算、分层与输出要求、样件范围、CHK-003 报告 | 未确认 | — |
+| G5 代表资产样件 | v1 | AST-002/AST-003 v1、CHK-004/CHK-005 报告、TASK-005 批量范围 | 未确认 | — |
+| G6 场景雏形 | v1 | unity/Assets/Scenes/ForestPath.unity 雏形、LAY-001 v1、CHK-008/CHK-009 报告 | 未确认 | — |
 
 | DEC | 日期 | 问题与选择 | 理由 | 影响 REQ / AST / TASK | 依据 |
 | --- | --- | --- | --- | --- | --- |
