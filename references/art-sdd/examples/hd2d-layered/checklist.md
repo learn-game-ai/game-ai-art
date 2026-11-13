@@ -11,9 +11,9 @@
 | CHK-005 | REQ-002 / AST-002、AST-003 / TASK-004 | 画面对照 | 深浅底无白边，2×2拼接无断边，资产配色与参考及已确认拆图一致 | 未测 | evidence/reviews/CHK-005-v1.md | 未检查 |
 | CHK-006 | REQ-002 / AST-004、AST-005 / TASK-005、TASK-013 | 静态 | 摆件96×96，精灵192×256且3×4帧，方向表完整；各任务分别报告对应资产 | 未测 | evidence/reviews/CHK-006-v1.md | 未检查 |
 | CHK-007 | REQ-002 / AST-004、AST-005 / TASK-005、TASK-013 | 画面对照 | Alpha边缘干净，帧脚底漂移≤1px，色板匹配参考及已确认拆图；各任务分别报告对应资产 | 未测 | evidence/reviews/CHK-007-v1.md | 未检查 |
-| CHK-008 | REQ-003 / AST-003、AST-005 / TASK-006 | 引擎运行 | Unity导入与C#编译无错误，Prefab无丢失引用，Play Mode测试角色不穿透，净通路≥96px=3单位 | 未测 | evidence/reviews/CHK-008-v1.md | 未检查 |
+| CHK-008 | REQ-002、REQ-003 / AST-002、AST-003、AST-004、AST-005 / TASK-006 | 引擎运行 | 全部资产导入并逐项检查，Prefab/Tile无丢失引用，Unity导入与C#编译无错误；Play Mode使用Rigidbody2D与BoxCollider2D测试对象，基准尺寸0.625×0.375单位、offset.y=0.1875，按0.75/1/1.5倍缩放沿主通路及障碍和边界受控物理移动，不穿透，净通路≥96px=3单位；报告参数与路线，交付场景无测试对象 | 未测 | evidence/reviews/CHK-008-v1.md | 未检查 |
 | CHK-009 | REQ-003 / AST-002、AST-003 / TASK-006 | 画面对照 | LAY-001 v1比例正确，视差滚动无空边 | 未测 | evidence/reviews/CHK-009-v1.md | 未检查 |
-| CHK-010 | REQ-003 / AST-002、AST-003、AST-004 / TASK-007 | 引擎运行与画面对照 | 全程2560px可通行，最大25摆件不封路，视差边缘连续；LAY-001 v2 地标、尺度、遮挡与碰撞符合规格及 G7 雏形基准，关键镜头截图与渲染/交互接入对象齐全，形成 G8 材料 | 未测 | evidence/reviews/CHK-010-v1.md | 未检查 |
+| CHK-010 | REQ-003 / AST-002、AST-003、AST-004、AST-005 / TASK-007 | 引擎运行与画面对照 | 按CHK-008测试参数与方法复测完整布局，全程2560px可通行，最大25摆件不封路；受控移动Camera至中心X=20及60，视差边缘连续；LAY-001 v2 地标、尺度、遮挡与碰撞符合规格及 G7 雏形基准，关键镜头截图、测试路线与渲染/交互接入对象齐全，交付场景无测试对象，形成 G8 材料 | 未测 | evidence/reviews/CHK-010-v1.md | 未检查 |
 | CHK-011 | REQ-004 / AST-002 / TASK-008 | 画面对照 | 三层明暗关系符合参考，Point过滤清晰，Game视图与Player相同镜头效果一致 | 未测 | evidence/reviews/CHK-011-v1.md | 未检查 |
 | CHK-012 | REQ-005 / AST-005 / TASK-009 | 引擎运行 | 四方向与斜向160px/s=5单位/s，0.75/1/1.5倍缩放碰撞同步，相机中心X限于20…60且不露空边 | 未测 | evidence/reviews/CHK-012-v1.md | 未检查 |
 | CHK-013 | REQ-006 / 场景级 / TASK-010 | 构建启动 | macOS Apple Silicon构建成功，从ForestPath入口启动，WASD/碰撞/相机正常，无脚本或资源错误 | 未测 | evidence/reviews/CHK-013-v1.md | 未检查 |
