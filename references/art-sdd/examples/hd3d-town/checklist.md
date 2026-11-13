@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | CHK-001 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 / TASK-001 | 静态 | 范围、Unity环境、镜头、米制尺度、模型与设备预算、交互和各REQ验收标准齐全，待明确项说明影响 | 未测 | evidence/reviews/CHK-001-v1.md | 未检查 |
 | CHK-002 | REQ-001 / AST-001 / TASK-002 | 画面对照 | 正交固定镜头下道路居中，4房屋与樱花层次可辨 | 未测 | evidence/reviews/CHK-002-v1.md | 未检查 |
-| CHK-003 | REQ-002 / AST-002、AST-003、AST-004、AST-005、AST-006 / TASK-003 | 静态 | 资产预算、原视角与正交输入、输出路径、角色和任务依赖齐全 | 未测 | evidence/reviews/CHK-003-v1.md | 未检查 |
+| CHK-003 | REQ-002 / AST-002、AST-003、AST-004、AST-005、AST-006 / TASK-003 | 静态 | 资产预算、原视角与正交输入、输出路径、角色和任务依赖齐全，逐项独立提示词可执行 | 未测 | evidence/reviews/CHK-003-v1.md | 未检查 |
 | CHK-004 | REQ-002 / AST-002、AST-004 / TASK-004 | 画面对照 | 正/侧/顶轮廓比例、门窗及树冠结构一致 | 未测 | evidence/reviews/CHK-004-v1.md | 未检查 |
 | CHK-005 | REQ-002 / AST-002、AST-004 / TASK-005 | 静态 | 房屋≤6000tris且4×3×3m，树≤2000tris且高3m；贴图与材质槽满足预算，FBX回读尺度与轴向正确 | 未测 | evidence/reviews/CHK-005-v1.md | 未检查 |
 | CHK-006 | REQ-002 / AST-002、AST-004 / TASK-005 | 画面对照 | 同镜头匹配参考，360°外部无缺面，比例和材质可辨 | 未测 | evidence/reviews/CHK-006-v1.md | 未检查 |

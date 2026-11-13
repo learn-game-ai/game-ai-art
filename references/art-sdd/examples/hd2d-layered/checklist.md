@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | CHK-001 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 / TASK-001 | 静态 | 范围、Unity环境、镜头、PPU、资源与设备预算、交互和各REQ验收标准齐全，待明确项说明影响 | 未测 | evidence/reviews/CHK-001-v1.md | 未检查 |
 | CHK-002 | REQ-001 / AST-001 / TASK-002 | 画面对照 | 固定镜头下远景与小径位置符合规格，角色可辨 | 未测 | evidence/reviews/CHK-002-v1.md | 未检查 |
-| CHK-003 | REQ-002 / AST-002、AST-003、AST-004、AST-005 / TASK-003 | 静态 | 资产尺寸、输入输出、样件范围、负责角色与任务依赖齐全 | 未测 | evidence/reviews/CHK-003-v1.md | 未检查 |
+| CHK-003 | REQ-002 / AST-002、AST-003、AST-004、AST-005 / TASK-003 | 静态 | 资产尺寸、输入输出、样件范围、负责角色与任务依赖齐全，逐项独立提示词可执行 | 未测 | evidence/reviews/CHK-003-v1.md | 未检查 |
 | CHK-004 | REQ-002 / AST-002、AST-003 / TASK-004 | 静态 | 图层2560×720，瓦片256×256且8×8，Alpha正确 | 未测 | evidence/reviews/CHK-004-v1.md | 未检查 |
 | CHK-005 | REQ-002 / AST-002、AST-003 / TASK-004 | 画面对照 | 深浅底无白边，2×2拼接无断边，样件配色与参考一致 | 未测 | evidence/reviews/CHK-005-v1.md | 未检查 |
 | CHK-006 | REQ-002 / AST-004、AST-005 / TASK-005 | 静态 | 摆件96×96，精灵192×256且3×4帧，方向表完整 | 未测 | evidence/reviews/CHK-006-v1.md | 未检查 |
@@ -19,5 +19,6 @@
 | CHK-013 | REQ-006 / 场景级 / TASK-010 | 构建启动 | macOS Apple Silicon构建成功，从ForestPath入口启动，WASD/碰撞/相机正常，无脚本或资源错误 | 未测 | evidence/reviews/CHK-013-v1.md | 未检查 |
 | CHK-014 | REQ-006 / 场景级 / TASK-010 | 设备性能 | macOS Player，M1 8GB、1280×720、800瓦片+25摆件+1角色，预热10秒采样60秒，P95≤16.7ms，纹理≤32MiB | 未测 | evidence/reviews/CHK-014-v1.md | 未检查 |
 | CHK-015 | REQ-006 / 场景级 / TASK-010 | 静态 | Unity工程Assets及.meta、Packages锁定文件、ProjectSettings、入口Scene、Player、操作说明和证据齐全，确认版本有效 | 未测 | evidence/reviews/CHK-015-v1.md | 未检查 |
+| CHK-016 | REQ-002 / AST-002、AST-003、AST-004、AST-005 / TASK-011 | 静态与画面对照 | 分层与元素输入符合已确认 AST 和独立提示词，透明区域正确，遮挡补全覆盖镜头范围，映射表齐全 | 未测 | evidence/reviews/CHK-016-v1.md | 未检查 |
 
 修复项：尚无实际检查，不预填缺陷。粒子和3D检查不适用，依据规格明确排除范围。

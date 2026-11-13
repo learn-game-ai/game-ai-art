@@ -5,7 +5,7 @@
 
 下一步：实际使用时核实环境并执行 TASK-001，提交 G0
 
-依赖：工具待核实，参考未生成，G0/G1/G2/G3/G4/G5 未确认
+依赖：工具待核实，参考未生成，G0/G1/G2/G3/G3A/G4/G5 未确认
 
 表内输出全部为预期。每项执行报告及其预览写入 `evidence/handoffs/<TASK-ID>-v1*`，审阅写入 `evidence/reviews/`；这些目录包含在对应派发范围内。
 
@@ -13,8 +13,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TASK-001 | 规格 / 小镇场景规格 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 | 用户目标、工程约束 | art-planner | art-scene-spec | evidence/planning/ | 规格与初始检查草案 | CHK-001，主 Agent 合并并提交 G0 | 待开始 |
 | TASK-002 | 参考图 / 小镇构图 | REQ-001 / AST-001 | TASK-001、G0，已确认规格 v1 | art-image-artist | art-reference-design | references/AST-001* | 提示词、平面设计图与参考图 | G1 提示词审核 → G2 平面设计图生成与审核 → 参考图制作；CHK-002，提交 G3 | 待开始 |
-| TASK-003 | 资产规划 / 拆解与排期 | REQ-002 / AST-002、AST-003、AST-004、AST-005、AST-006 | TASK-002、G3 | art-planner | art-asset-breakdown | evidence/planning/ | AST/TASK/CHK草案 | CHK-003，主 Agent 合并 | 待开始 |
-| TASK-004 | 资产规划 / 元素正交图 | REQ-002 / AST-002、AST-004 | TASK-003、G3 | art-image-artist | art-asset-breakdown | references/AST-002/、references/AST-004/ | 原视角与正/侧/顶图 | CHK-004 | 待开始 |
+| TASK-003 | 资产规划 / 清单与独立提示词 | REQ-002 / AST-002、AST-003、AST-004、AST-005、AST-006 | TASK-002、G3 | art-planner | art-asset-breakdown | evidence/planning/ | AST 清单、独立提示词及 TASK/CHK 草案 | CHK-003，主 Agent 合并并提交 G3A | 待开始 |
+| TASK-004 | 拆图任务 / 元素正交图 | REQ-002 / AST-002、AST-004 | TASK-003、G3A，AST 清单与独立提示词 v1 | art-image-artist | art-asset-breakdown | references/AST-002/、references/AST-004/ | 原视角与正/侧/顶图 | CHK-004 | 待开始 |
 | TASK-005 | 代表样件 / 房屋与树 | REQ-002 / AST-002、AST-004 | TASK-004 | art-modeler | art-3d-modeling | assets/AST-002/、assets/AST-004/ | blend、FBX、贴图、预览与指标 | CHK-005、CHK-006，提交 G4 | 待开始 |
 | TASK-006 | 批量资产 / 地面 | REQ-002 / AST-003 | TASK-005、G4 | art-modeler | art-3d-modeling | assets/AST-003/ | 地面FBX与blend | CHK-007、CHK-008中地面项 | 待开始 |
 | TASK-007 | 批量资产 / 角色与花瓣 | REQ-002 / AST-005、AST-006 | TASK-005、G4 | art-image-artist | art-2d-assets | assets/AST-005/、assets/AST-006/ | 精灵、花瓣和帧表 | CHK-007、CHK-008中图像项 | 待开始 |
