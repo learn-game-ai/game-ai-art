@@ -1,5 +1,5 @@
 ---
-description: 搭建 Unity Prefab 和场景雏形并扩展已确认布局
+description: 搭建 Unity Prefab 和场景雏形，准备 G7 审阅与完整布局后的 G8 布局确认
 ---
 
 先读取共享规则：`.trae/rules/art-sdd.md`（路径以工作区根目录为准）。

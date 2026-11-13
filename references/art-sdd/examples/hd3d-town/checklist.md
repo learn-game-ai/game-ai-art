@@ -14,7 +14,7 @@
 | CHK-008 | REQ-002 / AST-003、AST-005、AST-006 / TASK-006、TASK-007 | 画面对照 | 地面色板匹配参考及已确认拆图，角色帧无结构跳变，花瓣透明边缘干净 | 未测 | evidence/reviews/CHK-008-v1.md | 未检查 |
 | CHK-009 | REQ-003 / AST-002、AST-003、AST-005 / TASK-008 | 引擎运行 | Unity导入与C#编译无错误，Prefab及URP材质无缺失，Play Mode碰撞不穿透，主通路≥2m，缩放组件正常 | 未测 | evidence/reviews/CHK-009-v1.md | 未检查 |
 | CHK-010 | REQ-003 / AST-002、AST-003、AST-004 / TASK-008 | 画面对照 | LAY-001 v1与参考比例一致，1.6m标尺合理 | 未测 | evidence/reviews/CHK-010-v1.md | 未检查 |
-| CHK-011 | REQ-003 / AST-002、AST-003、AST-004 / TASK-009 | 引擎运行 | 4房屋6树1地面，24×16m范围内通路连续，实例尺寸正确 | 未测 | evidence/reviews/CHK-011-v1.md | 未检查 |
+| CHK-011 | REQ-003 / AST-002、AST-003、AST-004 / TASK-009 | 引擎运行与画面对照 | 4房屋6树1地面，24×16m范围内通路连续，实例尺寸正确；LAY-001 v2 地标、尺度、遮挡与碰撞符合规格及 G7 雏形基准，关键镜头截图与渲染/交互接入对象齐全，形成 G8 材料 | 未测 | evidence/reviews/CHK-011-v1.md | 未检查 |
 | CHK-012 | REQ-004 / AST-002、AST-004 / TASK-010 | 画面对照 | 固定镜头下外墙柔和，窗灯可辨，主体无过曝，布局保持；Game视图与Player效果一致 | 未测 | evidence/reviews/CHK-012-v1.md | 未检查 |
 | CHK-013 | REQ-004 / AST-002、AST-004 / TASK-010 | 引擎运行 | 同模型双实例不串色，反复调参不累积，关闭柔化恢复原材质 | 未测 | evidence/reviews/CHK-013-v1.md | 未检查 |
 | CHK-014 | REQ-005 / AST-005、AST-006 / TASK-011 | 引擎运行 | 四向/斜向3m/s，缩放0.75/1/1.5碰撞同步，相机投影不变；首帧有花瓣，地面下残留≤0.5m | 未测 | evidence/reviews/CHK-014-v1.md | 未检查 |
