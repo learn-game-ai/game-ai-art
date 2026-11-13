@@ -18,6 +18,9 @@ alwaysApply: false
 | 填写示例 | `references/art-sdd/examples/` |
 | 教程与源素材 | `references/美术场景制作教程.md`、`references/教程资源/` |
 | 新场景工作单元 | `scenes/<scene-id>/`，开始制作时建立 |
+| 规划草案 | 工作单元直属 `planning/`，用于规格、资产清单、任务等规划草案，由 art-planner 写入 |
+| 制作交接与证据 | 工作单元直属 `handoffs/`，用于制作交接报告、参数记录、预览和执行证据，由对应制作角色写入 |
+| 审阅报告与证据 | 工作单元直属 `reviews/`，用于审阅报告、检查证据及审阅工程副本，由 art-reviewer 写入 |
 | Unity 工程 | 默认工作单元内 `unity/`；已有工程使用规格登记的实际路径 |
 
 场景记录中的相对产物路径基于工作单元；`Assets/`、`Packages/`、`ProjectSettings/` 基于登记的 Unity 工程。恢复已有场景时沿用其路径。
@@ -88,7 +91,7 @@ alwaysApply: false
 
 - 内置主 Agent 使用 `art-sdd-workflow` 统筹，负责汇总资产清单、任务状态、检查结论和决策记录。专职 Subagent 不调度其他 Subagent。
 - 派发任务必须包含 REQ/AST/TASK、输入及其版本、可写路径、预期产物和 CHK 验收标准。主 Agent 统一分配或预留编号，避免并行草案重号。执行者只写任务授权的目录；未分配的共享文件由主 Agent 合并更新。
-- 制作与规划执行者按 handoff 模板在 `evidence/handoffs/<TASK-ID>-vN.md` 提交结果；art-reviewer 在任务分配的 `evidence/reviews/` 提交包含 handoff 字段的审阅报告，兼作交接。主 Agent 将各类报告的摘要和实际链接汇入工作单元 `handoff.md`。
+- art-planner 在任务分配的 `planning/` 提交规划草案及按 handoff 模板填写的交接报告；制作执行者在 `handoffs/<TASK-ID>-vN.md` 提交交接报告，参数记录、预览和执行证据放在任务分配的 `handoffs/` 子路径；art-reviewer 在任务分配的 `reviews/` 提交包含 handoff 字段的审阅报告，兼作交接，并保存检查证据及审阅工程副本。主 Agent 将各类报告的摘要和实际链接汇入工作单元 `handoff.md`。
 - 角色的专属写入范围与报告位置见对应 Agent；专业技能说明产物内容，具体落盘位置由任务指定。主 Agent 直接执行时也采用相同交接格式。
 - 同一 Unity 场景、共享 Prefab、工程配置、共享资源或 Blender 会话由一个执行者串行修改。独立资产可按工具能力、预算与目录边界并行。
 - 保留已确认布局、手动调整和现有工程结构。先核实文件归属与输入版本，再修改目标文件。

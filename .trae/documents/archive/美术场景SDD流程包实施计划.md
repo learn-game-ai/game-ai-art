@@ -179,7 +179,7 @@ flowchart TD
 | `decisions.md` | 决策/变更编号、三个确认节点、用户原始确认、确认版本、影响范围 |
 | `handoff.md` | 任务编号、输入版本、实际产物路径、检查结果、待解决项和建议下一步 |
 
-未来每个场景默认使用 `sdd/art-sdd/scenes/<scene-id>/` 工作单元，包含上述六类记录及 `references/`、`assets/`、`evidence/`，Godot 工程默认放入 `godot/`，已有工程则在规格中记录实际路径。本次不创建实际制作中的场景记录。
+未来每个场景默认使用 `sdd/art-sdd/scenes/<scene-id>/` 工作单元，包含上述六类记录及 `references/`、`assets/`、`handoffs/`、`reviews/`、`planning/`，Godot 工程默认放入 `godot/`，已有工程则在规格中记录实际路径。本次不创建实际制作中的场景记录。
 
 统一状态写在共享规则中：
 

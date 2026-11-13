@@ -7,7 +7,7 @@
 | TASK / 执行角色 | TASK-004 / art-image-artist |
 | REQ / AST | REQ-002 / AST-002、AST-003 |
 | 输入与版本 | spec.md v1；预期 references/AST-001_forest_v1.png v1，尚未生成 |
-| 可写范围 | references/AST-002*、references/AST-003*、assets/AST-002/、assets/AST-003/、evidence/handoffs/TASK-004-v1* |
+| 可写范围 | references/AST-002*、references/AST-003*、assets/AST-002/、assets/AST-003/、handoffs/TASK-004-v1* |
 | 实际产物 | 无；预期图层、瓦片和拼接预览见 asset-manifest.md |
 | 提议状态 | 待开始 |
 | 静态检查 | CHK-004 未检查 |

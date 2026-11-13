@@ -7,7 +7,7 @@
 | TASK / 执行角色 | TASK-005 / art-modeler |
 | REQ / AST | REQ-002 / AST-002、AST-004 |
 | 输入与版本 | spec.md v1；预期 references/AST-002/、references/AST-004/ 原视角和正交图v1，均未生成 |
-| 可写范围 | assets/AST-002/、assets/AST-004/、evidence/handoffs/TASK-005-v1* |
+| 可写范围 | assets/AST-002/、assets/AST-004/、handoffs/TASK-005-v1* |
 | 实际产物 | 无；预期房屋和树的blend、FBX、贴图与预览 |
 | 提议状态 | 待开始 |
 | 静态检查 | CHK-005 未检查，计划记录实际tris、尺寸、材质槽、贴图和FBX回读结果 |
