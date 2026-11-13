@@ -5,7 +5,7 @@
 
 下一步：实际使用时核实环境并执行 TASK-001，提交 G0
 
-依赖：工具待核实，参考未生成，G0/G1/G2/G3/G4/G5/GX/G6 未确认
+依赖：工具待核实，参考未生成，G0/G1/G2/G3/G4/G5/G6/G7 未确认
 
 表内输出全部为预期。每项执行报告及其预览写入 `evidence/handoffs/<TASK-ID>-v1*`，审阅写入 `evidence/reviews/`；这些目录包含在对应派发范围内。
 
@@ -20,8 +20,8 @@
 | TASK-005 | 资产制作 / 房屋与树 | P0 | 关键硬表面、360°结构、窗灯与植被材质 | REQ-002 / AST-002、AST-004 | TASK-004、TASK-013、TASK-014、G5，拆图成果 v1 | art-modeler | art-3d-modeling | assets/AST-002/、assets/AST-004/ | blend、FBX、贴图、预览与指标 | CHK-005、CHK-006 | 待开始 |
 | TASK-007 | 资产制作 / 角色与花瓣 | P0 | 关键方向帧、锚点与粒子透明组件 | REQ-002 / AST-005、AST-006 | TASK-004、TASK-013、TASK-014、G5，拆图成果 v1 | art-image-artist | art-2d-assets | assets/AST-005/、assets/AST-006/ | 精灵、花瓣和帧表 | CHK-007、CHK-008中图像项 | 待开始 |
 | TASK-006 | 资产制作 / 地面 | P1 | 复用主色板的地面配套资产 | REQ-002 / AST-003 | TASK-005、TASK-007、TASK-014、G5，拆图成果 v1 | art-modeler | art-3d-modeling | assets/AST-003/ | 地面FBX与blend | CHK-007、CHK-008中地面项 | 待开始 |
-| TASK-008 | 场景雏形 / 组件与比例 | 不适用 | 阶段依赖 | REQ-003 / AST-002、AST-003、AST-004、AST-005 | TASK-005、TASK-006、TASK-007、G5、GX（AST-002…AST-005） | art-scene-builder | art-unity-assembly | unity/ | 工程、Prefab、Assets/Scenes/SakuraTown.unity、LAY-001 v1 | CHK-009、CHK-010，提交 G6 | 待开始 |
-| TASK-009 | 完整布局 / 街道实例 | 不适用 | 阶段依赖 | REQ-003 / AST-002、AST-003、AST-004 | TASK-008、G6、GX（AST-002…AST-004） | art-scene-builder | art-unity-assembly | unity/Assets/Scenes/、unity/Assets/Prefabs/、unity/Assets/Art/ | 4房屋、6树、完整街道 | CHK-011 | 待开始 |
+| TASK-008 | 场景雏形 / 组件与比例 | 不适用 | 阶段依赖 | REQ-003 / AST-002、AST-003、AST-004、AST-005 | TASK-005、TASK-006、TASK-007、G5、G6（AST-002…AST-005） | art-scene-builder | art-unity-assembly | unity/ | 工程、Prefab、Assets/Scenes/SakuraTown.unity、LAY-001 v1 | CHK-009、CHK-010，提交 G7 | 待开始 |
+| TASK-009 | 完整布局 / 街道实例 | 不适用 | 阶段依赖 | REQ-003 / AST-002、AST-003、AST-004 | TASK-008、G7、G6（AST-002…AST-004） | art-scene-builder | art-unity-assembly | unity/Assets/Scenes/、unity/Assets/Prefabs/、unity/Assets/Art/ | 4房屋、6树、完整街道 | CHK-011 | 待开始 |
 | TASK-010 | 渲染 / 黏土与光照 | 不适用 | 阶段依赖 | REQ-004 / AST-002、AST-004 | TASK-009 | art-lookdev-artist | art-lookdev、unity-clay-render-options | unity/Assets/Scenes/、unity/Assets/Art/Materials/、unity/Assets/Art/Shaders/、unity/Assets/Scripts/Rendering/、unity/Assets/Prefabs/、unity/Assets/Settings/ | 黏土组件、材质与灯光参数、对照图 | CHK-012、CHK-013 | 待开始 |
 | TASK-011 | 交互 / 角色、花瓣、相机 | 不适用 | 阶段依赖 | REQ-005 / AST-005、AST-006 | TASK-010 | art-interaction-builder | art-interaction | unity/Assets/Scenes/、unity/Assets/Scripts/、unity/Assets/Prefabs/、unity/Assets/Art/Animations/、unity/Assets/Art/AST-006/、unity/Assets/Settings/、unity/ProjectSettings/ | 输入与Animator、Particle System、操作场景与首帧证据 | CHK-014 | 待开始 |
 | TASK-012 | 验收 / 构建与全量复查 | 不适用 | 阶段依赖 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 | TASK-011 | art-reviewer | art-scene-review | evidence/reviews/ | Player、构建/启动日志、最终报告 | CHK-015、CHK-016、CHK-017，全部适用项通过 | 待开始 |

@@ -6,7 +6,7 @@
 
 下一步：实际使用时核实环境并执行 TASK-001，提交 G0
 
-依赖：未生成参考图，G0/G1/G2/G3/G4/G5/GX/G6 均未确认
+依赖：未生成参考图，G0/G1/G2/G3/G4/G5/G6/G7 均未确认
 
 本表是完整排期示例。路径均为预期；每项执行报告写入 `evidence/handoffs/<TASK-ID>-v1.md`，审阅报告写入 `evidence/reviews/`。这些路径包含在对应派发范围内。
 
@@ -20,8 +20,8 @@
 | TASK-004 | 资产制作 / 图层与瓦片 | P0 | 关键透明分层与瓦片连接结构 | REQ-002 / AST-002、AST-003 | TASK-011、TASK-012、G5，拆图成果 v1 | art-image-artist | art-2d-assets | assets/AST-002/、assets/AST-003/ | 图层、瓦片与拼接预览 | CHK-004、CHK-005 | 待开始 |
 | TASK-005 | 资产制作 / 角色 | P0 | 关键方向帧与脚底锚点组件 | REQ-002 / AST-005 | TASK-011、TASK-012、G5，拆图成果 v1 | art-image-artist | art-2d-assets | assets/AST-005/ | 角色透明 PNG 与帧表 | CHK-006、CHK-007中角色项 | 待开始 |
 | TASK-013 | 资产制作 / 树桩 | P1 | 复用主色板与脚底锚点的配套摆件 | REQ-002 / AST-004 | TASK-004、TASK-005、TASK-012、G5，拆图成果 v1 | art-image-artist | art-2d-assets | assets/AST-004/ | 树桩透明 PNG | CHK-006、CHK-007中摆件项 | 待开始 |
-| TASK-006 | 场景雏形 / 组件与小径 | 不适用 | 阶段依赖 | REQ-003 / AST-002、AST-003、AST-005 | TASK-004、TASK-005、G5、GX（AST-002、AST-003、AST-005） | art-scene-builder | art-unity-assembly | unity/ | 工程、Prefab、Assets/Scenes/ForestPath.unity、LAY-001 v1 | CHK-008、CHK-009，提交 G6 | 待开始 |
-| TASK-007 | 完整布局 / 扩展森林 | 不适用 | 阶段依赖 | REQ-003 / AST-002、AST-003、AST-004 | TASK-006、TASK-013、G6、GX（AST-002…AST-004） | art-scene-builder | art-unity-assembly | unity/Assets/Scenes/、unity/Assets/Prefabs/、unity/Assets/Art/ | 完整森林 Scene | CHK-010 | 待开始 |
+| TASK-006 | 场景雏形 / 组件与小径 | 不适用 | 阶段依赖 | REQ-003 / AST-002、AST-003、AST-005 | TASK-004、TASK-005、G5、G6（AST-002、AST-003、AST-005） | art-scene-builder | art-unity-assembly | unity/ | 工程、Prefab、Assets/Scenes/ForestPath.unity、LAY-001 v1 | CHK-008、CHK-009，提交 G7 | 待开始 |
+| TASK-007 | 完整布局 / 扩展森林 | 不适用 | 阶段依赖 | REQ-003 / AST-002、AST-003、AST-004 | TASK-006、TASK-013、G7、G6（AST-002…AST-004） | art-scene-builder | art-unity-assembly | unity/Assets/Scenes/、unity/Assets/Prefabs/、unity/Assets/Art/ | 完整森林 Scene | CHK-010 | 待开始 |
 | TASK-008 | 渲染 / 二维调色 | 不适用 | 阶段依赖 | REQ-004 / AST-002 | TASK-007 | art-lookdev-artist | art-lookdev | unity/Assets/Scenes/、unity/Assets/Art/Materials/、unity/Assets/Settings/ | 调色与前后截图 | CHK-011 | 待开始 |
 | TASK-009 | 交互 / 角色与相机 | 不适用 | 阶段依赖 | REQ-005 / AST-005 | TASK-008 | art-interaction-builder | art-interaction | unity/Assets/Scenes/、unity/Assets/Scripts/、unity/Assets/Prefabs/、unity/Assets/Art/Animations/、unity/Assets/Settings/、unity/ProjectSettings/ | 角色、碰撞、Input Actions、Animator、Camera | CHK-012 | 待开始 |
 | TASK-010 | 验收 / 构建与全量复查 | 不适用 | 阶段依赖 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 | TASK-009 | art-reviewer | art-scene-review | evidence/reviews/ | Player、构建/启动日志、最终报告及证据 | CHK-013、CHK-014、CHK-015，全部适用项通过 | 待开始 |
