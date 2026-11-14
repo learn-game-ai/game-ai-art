@@ -20,7 +20,6 @@
 
 - [完整流程](../../references/art-sdd/workflow.md)：供人阅读的阶段说明。
 - [记录模板](../../references/art-sdd/templates/)和[填写示例](../../references/art-sdd/examples/)：场景数据结构。
-- [来源与调整](../../references/art-sdd/source-notes.md)：教程来源和参数化说明。
 - [Unity 组装技能](../skills/art-unity-assembly/SKILL.md)：资源导入、Prefab、二维/三维组装与场景雏形。
 - [Unity 黏土组件技能](../skills/unity-clay-render-options/SKILL.md)：六项材质参数的实现和验证规范，可单独使用。
 

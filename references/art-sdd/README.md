@@ -1,5 +1,7 @@
 # 美术场景 SDD 流程包
 
+当前版本：v1（2026-11-14）。
+
 从规格、参考图到可验收的 Unity 场景，覆盖 HD-2D 与 HD-3D 路线。先确认规格，再编写并审核提示词，生成并确认参考图，随后确认成品资产、场景雏形和完整布局；完整布局经 G8 确认后进入渲染与交互。
 
 ## 开始使用
@@ -54,8 +56,10 @@
 
 阅读 [完整流程](workflow.md)；参考 [二维示例](examples/hd2d-layered/spec.md) 和 [三维示例](examples/hd3d-town/spec.md)。示例只演示记录方式，所有制作产物均为预期路径，尚未生成或验收。
 
+场景工作单元中的 `tasks.md` 用于查看整体排期，直属 `tasks/` 用于查阅各项 TASK 执行文档。具体记录与维护方式见 [TASK 执行文档](../../.trae/rules/art-sdd.md#task-执行文档)。
+
 ## 迁移
 
 一起复制 `.trae/` 中本流程的规则、命令、角色、技能和说明，以及 `references/art-sdd/` 配套资料。迁移正在制作的项目时，再携带对应 `scenes/<scene-id>/` 和外置 Unity 工程，工程文件范围按 [共享规则](../../.trae/rules/art-sdd.md#unity-工程契约)。目标已有配置时合并对应文件，并在场景规格中更新工程路径。
 
-黏土技能可单独复制 `unity-clay-render-options/` 目录（包含参数参考）到目标项目技能目录，按 [技能说明](../../.trae/skills/unity-clay-render-options/SKILL.md) 实现并验证。教程和大型源素材可按需携带，出处保留在 [来源与调整](source-notes.md)。
+黏土技能可单独复制 `unity-clay-render-options/` 目录（包含参数参考）到目标项目技能目录，按 [技能说明](../../.trae/skills/unity-clay-render-options/SKILL.md) 实现并验证。
