@@ -1,6 +1,6 @@
 # 场景正式记录模板包
 
-版本：1.0.0
+版本：1.0.1
 
 适用对象：新建或恢复 art 场景工作单元。公共约束见[项目规则入口](../../../.trae/rules/rules.md)；本目录提供字段和初始化用法，不另行定义公共规则。
 
@@ -40,7 +40,7 @@
 
 ## 旧模板迁移
 
-| 旧文件 | 当前入口 |
+| 历史文件名 | 当前入口 |
 | --- | --- |
 | asset-manifest.md | assets.md、assets/asset.md、prompts.md、prompts/prompt.md |
 | checklist.md | reviews.md、reviews/review.md |
@@ -49,4 +49,4 @@
 | spec.md | 当前 spec.md，专业字段保留 |
 | tasks.md | 当前四列 tasks.md 与 tasks/task.md |
 
-四份旧文件只提供迁移导航，不属于初始化清单。旧字段逐项映射见[本项迁移交付](../../../docs/constitution-refactor/references/TASK-9.3.0-template-migration.md)。命令和统筹技能的初始化接入由 TASK-9.4.0 更新。
+旧文件名用于定位已有场景记录的迁移去向；初始化采用上列当前模板。旧字段逐项映射见[字段迁移表](../../../docs/constitution-refactor/references/TASK-9.3.0-template-migration.md)。命令和统筹技能已由 TASK-9.4.0 接入初始化清单。
