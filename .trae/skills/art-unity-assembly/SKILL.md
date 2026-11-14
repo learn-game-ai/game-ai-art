@@ -5,8 +5,6 @@ description: 将资产组装为 Unity 场景；导入资源、制作 Prefab、�
 
 # Unity 组装
 
-当前配置版本：v4（2026-11-13）。
-
 先读取共享规则：`.trae/rules/art-sdd.md`（路径以工作区根目录为准）。
 
 ## 输入
