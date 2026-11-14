@@ -9,7 +9,7 @@
 | 场景 ID / 规格文档版本 | `forest-path` / 2.0.0 |
 | 用途与目标体验 | 展示可横向探索的森林小径，体验远中近景视差、四方向角色和脚底排序遮挡 |
 | 路线 / 组件体系 | HD-2D / Unity 2D、SpriteRenderer、Tilemap与2D物理，移动平面XY |
-| 工作单元 / Unity 工程 | 示例位于references/art-sdd/examples/hd2d-layered；真实初始化预期scenes/forest-path/ / unity/ |
+| 工作单元 / Unity 工程 | 示例位于docs/examples/hd2d-layered；真实初始化预期scenes/forest-path/ / unity/ |
 | Editor / 管线 / Renderer | 拟用Unity 2021 LTS，准确补丁待核实 / URP / 2D Renderer，实际资产待创建 |
 | 包与输入方案 | com.unity.render-pipelines.universal、com.unity.inputsystem、com.unity.2d.sprite、com.unity.2d.tilemap；锁定版本待核实 / Input System |
 | 图形 API / 色彩空间 | macOS Metal / Linear |

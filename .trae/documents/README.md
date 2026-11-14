@@ -1,6 +1,6 @@
 # 流程配置导航
 
-版本：1.0.2
+版本：1.0.3
 
 从 [使用指南](../../docs/README.md) 开始制作场景；维护这套配置时先读 [配置维护规则](../rules/art-config.md)。
 
@@ -23,7 +23,7 @@
 ## 配套资料
 
 - [完整流程](../../docs/workflow.md)：供人阅读的阶段说明。
-- [记录模板](../../docs/templates/)和[填写示例](../../references/art-sdd/examples/)：场景数据结构。
+- [记录模板](../../docs/templates/)和[填写示例](../../docs/examples/)：场景数据结构。
 - [Unity 组装技能](../skills/art-unity-assembly/SKILL.md)：资源导入、Prefab、二维/三维组装与场景雏形。
 - [Unity 黏土组件技能](../skills/unity-clay-render-options/SKILL.md)：六项材质参数的实现和验证规范，可单独使用。
 

@@ -9,7 +9,7 @@
 | 场景 ID / 规格文档版本 | `sakura-town` / 2.0.0 |
 | 用途与目标体验 | 展示可漫游的樱花街道，体验柔和黏土材质、四方向精灵移动和飘落花瓣 |
 | 路线 / 组件体系 | HD-3D / Unity 3D场景与物理；角色为SpriteRenderer立牌，花瓣为Particle System |
-| 工作单元 / Unity 工程 | 示例位于references/art-sdd/examples/hd3d-town；真实初始化预期scenes/sakura-town/ / unity/ |
+| 工作单元 / Unity 工程 | 示例位于docs/examples/hd3d-town；真实初始化预期scenes/sakura-town/ / unity/ |
 | Editor / 管线 / Renderer | 拟用Unity 2021 LTS，准确补丁待核实 / URP / Universal Renderer，实际资产待创建 |
 | 包与输入方案 | com.unity.render-pipelines.universal、com.unity.inputsystem；锁定版本待核实 / Input System；不使用Cinemachine或glTF |
 | 图形 API / 色彩空间 | macOS Metal / Linear |
