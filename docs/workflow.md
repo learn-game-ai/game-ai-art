@@ -1,10 +1,10 @@
 # 美术场景制作流程
 
-版本：1.0.0
+版本：1.0.1
 
-主 Agent 使用 `art-sdd-workflow` 维护阶段与交接。共同规范见 [共享规则](../../.trae/rules/art-sdd.md)，场景正式记录使用同一套 [模板](templates/)。执行任务按 [TASK 执行文档](../../.trae/rules/art-sdd.md#task-执行文档) 约定记录在工作单元的 `tasks/` 中。
+主 Agent 使用 `art-sdd-workflow` 维护阶段与交接。共同规范见 [共享规则](../.trae/rules/art-sdd.md)，场景正式记录使用同一套 [模板](../references/art-sdd/templates/)。执行任务按 [TASK 执行文档](../.trae/rules/art-sdd.md#task-执行文档) 约定记录在工作单元的 `tasks/` 中。
 
-任务按 [TASK 编号与修订](../../.trae/rules/art-sdd.md#task-编号与修订) 编号。两套排期示例分别用 `TASK-1.1.0`、`TASK-2.1.0`、`TASK-3.1.0` 表示提示词、平面设计图和场景参考图任务；G8 确认后的渲染、交互和验收见各示例后续步骤。
+任务按 [TASK 编号与修订](../.trae/rules/art-sdd.md#task-编号与修订) 编号。两套排期示例分别用 `TASK-1.1.0`、`TASK-2.1.0`、`TASK-3.1.0` 表示提示词、平面设计图和场景参考图任务；G8 确认后的渲染、交互和验收见各示例后续步骤。
 
 ## 顺序与分支
 
@@ -61,19 +61,19 @@ flowchart TD
 
 二维分支使用 SpriteRenderer、Grid/Tilemap、Collider2D 和正交 Camera；三维分支使用模型 Prefab、Renderer、Collider 和光照。路线名称沿用教程，组件体系与渲染管线以规格为准。
 
-Unity 组装从已完成资产导入开始，先验证尺度、材质和 `.meta` 引用，再形成可复用 Prefab，最后扩展 Scene。渲染阶段按 2D Renderer 或三维管线配置灯光与后期；交互阶段接入输入、Animator、物理、Particle System 和相机。最终验收分别覆盖 Editor 导入/Play Mode、目标 Player 构建与启动、实际画面和设备性能。工程契约见共享规则，操作步骤见 [组装技能](../../.trae/skills/art-unity-assembly/SKILL.md)。
+Unity 组装从已完成资产导入开始，先验证尺度、材质和 `.meta` 引用，再形成可复用 Prefab，最后扩展 Scene。渲染阶段按 2D Renderer 或三维管线配置灯光与后期；交互阶段接入输入、Animator、物理、Particle System 和相机。最终验收分别覆盖 Editor 导入/Play Mode、目标 Player 构建与启动、实际画面和设备性能。工程契约见共享规则，操作步骤见 [组装技能](../.trae/skills/art-unity-assembly/SKILL.md)。
 
-G7/G8 的通路与碰撞用符合角色碰撞规格的测试对象验证，具体边界见 [共享规则](../../.trae/rules/art-sdd.md#确认点)，测试方法见组装技能。雏形放置主要实例，G7 后扩展完整布局，G8 后接入正式交互。
+G7/G8 的通路与碰撞用符合角色碰撞规格的测试对象验证，具体边界见 [共享规则](../.trae/rules/art-sdd.md#确认点)，测试方法见组装技能。雏形放置主要实例，G7 后扩展完整布局，G8 后接入正式交互。
 
 ## 审阅与确认
 
-G0 看规格，G1 审核提示词，G2 生成平面设计图并人工审核，G3 看参考图，G4 看 AST 清单、独立提示词与 TASK 优先级及依据，G5 看拆图成果及资产制作范围，G6 在所有资产完成后统一检查成品资产，G7 看雏形空间关系，G8 确认完整布局的地标、尺度、遮挡、通路与碰撞。提示词审核通过后生成平面设计图，明确地标、通路和空间布局；主 Agent 提交用户人工审核，通过后制作候选参考图。各节点的必备材料、推进范围和确认记录统一见 [制作规则](../../.trae/rules/art-sdd.md#确认点)，填写方式见 [来源与确认记录模板](templates/sources.md)。
+G0 看规格，G1 审核提示词，G2 生成平面设计图并人工审核，G3 看参考图，G4 看 AST 清单、独立提示词与 TASK 优先级及依据，G5 看拆图成果及资产制作范围，G6 在所有资产完成后统一检查成品资产，G7 看雏形空间关系，G8 确认完整布局的地标、尺度、遮挡、通路与碰撞。提示词审核通过后生成平面设计图，明确地标、通路和空间布局；主 Agent 提交用户人工审核，通过后制作候选参考图。各节点的必备材料、推进范围和确认记录统一见 [制作规则](../.trae/rules/art-sdd.md#确认点)，填写方式见 [来源与确认记录模板](../references/art-sdd/templates/sources.md)。
 
-审阅报告交主 Agent 汇总；制作中的普通缺陷按 [状态与证据](../../.trae/rules/art-sdd.md#状态与证据)安排修复与复查，影响已确认目标或基准时重审相应范围。`/art-review` 完成报告后结束。
+审阅报告交主 Agent 汇总；制作中的普通缺陷按 [状态与证据](../.trae/rules/art-sdd.md#状态与证据)安排修复与复查，影响已确认目标或基准时重审相应范围。`/art-review` 完成报告后结束。
 
 ## 角色与技能
 
-[统筹技能](../../.trae/skills/art-sdd-workflow/SKILL.md#调度表)维护阶段与角色的路由；各[角色文件](../../.trae/agents/)列出对应技能和专属写入范围。维护配置时从[配置导航](../../.trae/documents/README.md)进入。
+[统筹技能](../.trae/skills/art-sdd-workflow/SKILL.md#调度表)维护阶段与角色的路由；各[角色文件](../.trae/agents/)列出对应技能和专属写入范围。维护配置时从[配置导航](../.trae/documents/README.md)进入。
 
 ## 一次资产交接
 

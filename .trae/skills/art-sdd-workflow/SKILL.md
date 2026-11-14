@@ -113,4 +113,4 @@ description: 统筹美术场景 SDD 的阶段路由、委派与记录合并；�
 
 制作入口输出本次更新的正式记录、审核及交接索引、当前任务阶段与下一步；状态入口仅输出摘要。结束前按 CFG-021–CFG-025、ART-060、ART-129 核对本次实际修改，按 ART-107–ART-112 核对节点材料提交和有效确认；只报告实际验证范围。
 
-初始化和字段用法见[模板包](../../../references/art-sdd/templates/README.md)，阶段说明见[完整流程](../../../references/art-sdd/workflow.md)。
+初始化和字段用法见[模板包](../../../references/art-sdd/templates/README.md)，阶段说明见[完整流程](../../../docs/workflow.md)。
