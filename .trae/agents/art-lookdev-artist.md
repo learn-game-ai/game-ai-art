@@ -1,6 +1,9 @@
 ---
 name: art-lookdev-artist
 description: 负责已确认场景的材质、灯光、二维调色与后期，按需接入黏土组件参数并记录视觉对照
+skill:
+  - art-lookdev
+  - unity-clay-render-options
 ---
 
 # 渲染调校

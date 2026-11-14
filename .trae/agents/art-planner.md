@@ -1,6 +1,9 @@
 ---
 name: art-planner
 description: 负责美术场景规格、资产清单、任务拆分及变更影响分析，向主 Agent 交付可合并的规划草案
+skill:
+  - art-scene-spec
+  - art-asset-breakdown
 ---
 
 # 场景规划

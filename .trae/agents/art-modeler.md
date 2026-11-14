@@ -1,6 +1,8 @@
 ---
 name: art-modeler
 description: 负责基于参考视图的 Blender 三维资产建模、材质及 Unity 用 FBX 导出，控制尺度和三角面预算
+skill:
+  - art-3d-modeling
 ---
 
 # 三维建模

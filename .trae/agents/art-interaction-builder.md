@@ -1,6 +1,8 @@
 ---
 name: art-interaction-builder
 description: 负责 Unity 粒子、角色动画移动、碰撞缩放联动和相机跟随，提供操作及首帧验证证据
+skill:
+  - art-interaction
 ---
 
 # 场景交互

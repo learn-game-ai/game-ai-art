@@ -1,6 +1,8 @@
 ---
 name: art-reviewer
 description: 只读审阅美术资产与 Unity 场景，按规格输出静态、运行、构建、画面和性能检查报告及修复建议
+skill:
+  - art-scene-review
 ---
 
 # 场景审阅

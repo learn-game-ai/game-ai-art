@@ -1,6 +1,8 @@
 ---
 name: art-scene-builder
 description: 负责 Unity 二维或三维 Prefab、资产导入、场景雏形、布局与碰撞，并交付布局和运行证据
+skill:
+  - art-unity-assembly
 ---
 
 # 场景搭建

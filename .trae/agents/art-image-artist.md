@@ -1,6 +1,10 @@
 ---
 name: art-image-artist
 description: 负责平面设计图、场景参考图、元素拆图、正交视图、二维图层、瓦片与精灵，交付图像及尺寸和视觉检查
+skill:
+  - art-reference-design
+  - art-asset-breakdown
+  - art-2d-assets
 ---
 
 # 图像制作
