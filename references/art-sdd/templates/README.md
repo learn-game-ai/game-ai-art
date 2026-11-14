@@ -1,6 +1,6 @@
 # 场景正式记录模板包
 
-版本：1.0.1
+版本：1.0.2
 
 适用对象：新建或恢复 art 场景工作单元。公共约束见[项目规则入口](../../../.trae/rules/rules.md)；本目录提供字段和初始化用法，不另行定义公共规则。
 
@@ -8,7 +8,6 @@
 
 | 模板 | 工作单元目标 | 采用规则 |
 | --- | --- | --- |
-| [rules.md](rules.md) | rules.md | G-04、CFG-013 |
 | [sources.md](sources.md) | sources.md | S-01–S-08、A-06–A-11 |
 | [changes.md](changes.md) | changes.md | V-08、V-09、ART-210–ART-218 |
 | [spec.md](spec.md) | spec.md | Q-01–Q-08、ART-050–ART-060 |
@@ -19,9 +18,9 @@
 | [prompts.md](prompts.md) | prompts.md | ART-066、ART-067 |
 | [assets.md](assets.md) | assets.md | ART-061–ART-065、ART-099 |
 
-1. 将上表十份模板复制到工作单元直属目录，建立 `references/`、`tasks/`、`reviews/`、`handoffs/`、`prompts/`、`assets/`。
+1. 将上表九份模板复制到工作单元直属目录，建立 `references/`、`tasks/`、`reviews/`、`handoffs/`、`prompts/`、`assets/`。
 2. 按 CFG-016–CFG-020、CFG-026 登记真实 TASK；使用下表详情模板，替换场景、编号、路径和正文占位符。
-3. 重算 rules.md 中项目入口相对于工作单元的链接，登记当前规则版本；其他占位路径填写为 CFG-013、ART-003、ART-004 对应的路径。
+3. 在 sources.md 登记当前规则版本；占位路径填写为 CFG-013、ART-003、ART-004 对应的路径。
 4. 正式文档自身版本初始化为 `1.0.0`；本包模板版本和输入版本在 sources.md 登记。迁移已有文档采用 V-02–V-04，已有任务标识按 T-05 保留。
 5. 索引中的占位行在创建实际详情时替换；尚无记录的索引仅保留表头。逐份填写目标、范围、专业参数和可判定验收标准，完成对应审核。
 
