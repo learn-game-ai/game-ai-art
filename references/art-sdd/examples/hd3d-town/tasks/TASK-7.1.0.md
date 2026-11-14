@@ -1,6 +1,6 @@
 # 示例：sakura-town · TASK-7.1.0 · 场景雏形 / 组件与比例
 
-版本：1.0.0
+版本：1.0.1
 
 采用 T-02–T-12、ART-120–ART-129、ART-130–ART-146、ART-152–ART-155。
 
@@ -9,7 +9,7 @@
 | 固定 TASK 编号 | TASK-7.1.0 |
 | 状态 | 待开始 |
 | 阻塞标识 / 所需条件 | 无 / 未实际派发 |
-| 状态事件 / 来源或证据 | 历史示例任务迁移，未发生派发或启动；SRC-001 |
+| 状态事件 / 来源或证据 | 示例任务尚未派发或启动；SRC-001 |
 | 归属节点 | G7 |
 | 当前执行阶段 | 场景雏形 |
 | 执行步骤 | 场景雏形 / 组件与比例 |
@@ -29,24 +29,24 @@
 | 对象 | 路径 | 文档版本 | 产物 / 工程基线版本 | 来源 SRC |
 | --- | --- | --- | --- | --- |
 | 当前规格 | ../spec.md | 2.0.0 | 不适用 | SRC-003 |
-| 模板及规则基准 | ../sources.md | 1.0.0 | 不适用 | SRC-002 |
-| 前置任务详情 | TASK-6.1.0.md | 1.0.0 | 尚无产物 | SRC-003 |
-| 前置任务详情 | TASK-6.3.0.md | 1.0.0 | 尚无产物 | SRC-003 |
-| 前置任务详情 | TASK-6.2.0.md | 1.0.0 | 尚无产物 | SRC-003 |
+| 模板及规则基准 | ../sources.md | 2.0.0 | 不适用 | SRC-002 |
+| 前置任务详情 | TASK-6.1.0.md | 1.0.1 | 尚无产物 | SRC-003 |
+| 前置任务详情 | TASK-6.3.0.md | 1.0.1 | 尚无产物 | SRC-003 |
+| 前置任务详情 | TASK-6.2.0.md | 1.0.1 | 尚无产物 | SRC-003 |
 | 设计参考说明 | ../references/sakura-town-设计基准-b01.md | 1.0.0 | 参考图尚未生成 | SRC-003 |
-| 资产详情 | ../assets/AST-002.md | 1.0.0 | 尚未制作 | SRC-003 |
-| 资产详情 | ../assets/AST-003.md | 1.0.0 | 尚未制作 | SRC-003 |
-| 资产详情 | ../assets/AST-004.md | 1.0.0 | 尚未制作 | SRC-003 |
-| 资产详情 | ../assets/AST-005.md | 1.0.0 | 尚未制作 | SRC-003 |
-| 资产详情 | ../assets/AST-006.md | 1.0.0 | 尚未制作 | SRC-003 |
+| 资产详情 | ../assets/AST-002.md | 1.0.1 | 尚未制作 | SRC-003 |
+| 资产详情 | ../assets/AST-003.md | 1.0.1 | 尚未制作 | SRC-003 |
+| 资产详情 | ../assets/AST-004.md | 1.0.1 | 尚未制作 | SRC-003 |
+| 资产详情 | ../assets/AST-005.md | 1.0.1 | 尚未制作 | SRC-003 |
+| 资产详情 | ../assets/AST-006.md | 1.0.1 | 尚未制作 | SRC-003 |
 
 ## 依赖关系
 
 | 前置 TASK / 工程约束 / 用户目标 | 前置结果或所需条件 | 前置节点确认对象及版本 | 有效范围 / SRC |
 | --- | --- | --- | --- |
-| [TASK-6.1.0.md](TASK-6.1.0.md) 1.0.0 | 前置交付及关联CHK通过 | 所需节点：G5、G6 | 尚无有效确认；见 ../sources.md |
-| [TASK-6.3.0.md](TASK-6.3.0.md) 1.0.0 | 前置交付及关联CHK通过 | 所需节点：G5、G6 | 尚无有效确认；见 ../sources.md |
-| [TASK-6.2.0.md](TASK-6.2.0.md) 1.0.0 | 前置交付及关联CHK通过 | 所需节点：G5、G6 | 尚无有效确认；见 ../sources.md |
+| [TASK-6.1.0.md](TASK-6.1.0.md) 1.0.1 | 前置交付及关联CHK通过 | 所需节点：G5、G6 | 尚无有效确认；见 ../sources.md |
+| [TASK-6.3.0.md](TASK-6.3.0.md) 1.0.1 | 前置交付及关联CHK通过 | 所需节点：G5、G6 | 尚无有效确认；见 ../sources.md |
+| [TASK-6.2.0.md](TASK-6.2.0.md) 1.0.1 | 前置交付及关联CHK通过 | 所需节点：G5、G6 | 尚无有效确认；见 ../sources.md |
 
 ## 执行内容
 
@@ -63,11 +63,11 @@
 
 | CHK | 检查对象 | 方法与通过条件 | 审核详情 |
 | --- | --- | --- | --- |
-| CHK-009 | REQ-002、REQ-003 / AST-002、AST-003、AST-004、AST-005、AST-006 | 全部资产导入并逐项检查，Prefab及URP材质无缺失，Unity导入与C#编译无错误；Play Mode使用CharacterController测试胶囊，基准高1.6m、半径0.25m、center.y=0.8，按0.75/1/1.5倍缩放同步尺寸、中心与stepOffset，沿主通路及建筑和边界执行Move并处理接地，不穿透，主通路≥2m；报告参数与路线，交付场景无测试对象 | [../reviews/sakura-town-全阶段-b01.md](../reviews/sakura-town-全阶段-b01.md) 1.0.0 |
-| CHK-010 | REQ-002、REQ-003 / AST-002、AST-003、AST-004、AST-005、AST-006 | LAY-001 1.0.0与参考比例一致，1.6m标尺合理 | [../reviews/sakura-town-全阶段-b01.md](../reviews/sakura-town-全阶段-b01.md) 1.0.0 |
-| CHK-026 | REQ-002 / 场景级 | 包恢复：manifest.json与packages-lock.json一致，所需包恢复成功，无缺包错误 | [检查计划](../reviews/sakura-town-全阶段-b01.md) 1.0.0 |
-| CHK-027 | REQ-002 / 场景级 | C#编译：Editor编译完成，无C#错误 | [检查计划](../reviews/sakura-town-全阶段-b01.md) 1.0.0 |
-| CHK-028 | REQ-002 / 场景级 | 资源引用：全部AST导入尺度、轴向、材质、贴图与Prefab引用正确 | [检查计划](../reviews/sakura-town-全阶段-b01.md) 1.0.0 |
+| CHK-009 | REQ-002、REQ-003 / AST-002、AST-003、AST-004、AST-005、AST-006 | 全部资产导入并逐项检查，Prefab及URP材质无缺失，Unity导入与C#编译无错误；Play Mode使用CharacterController测试胶囊，基准高1.6m、半径0.25m、center.y=0.8，按0.75/1/1.5倍缩放同步尺寸、中心与stepOffset，沿主通路及建筑和边界执行Move并处理接地，不穿透，主通路≥2m；报告参数与路线，交付场景无测试对象 | [../reviews/sakura-town-全阶段-b01.md](../reviews/sakura-town-全阶段-b01.md) 1.0.1 |
+| CHK-010 | REQ-002、REQ-003 / AST-002、AST-003、AST-004、AST-005、AST-006 | LAY-001 1.0.0与参考比例一致，1.6m标尺合理 | [../reviews/sakura-town-全阶段-b01.md](../reviews/sakura-town-全阶段-b01.md) 1.0.1 |
+| CHK-026 | REQ-002 / 场景级 | 包恢复：manifest.json与packages-lock.json一致，所需包恢复成功，无缺包错误 | [检查计划](../reviews/sakura-town-全阶段-b01.md) 1.0.1 |
+| CHK-027 | REQ-002 / 场景级 | C#编译：Editor编译完成，无C#错误 | [检查计划](../reviews/sakura-town-全阶段-b01.md) 1.0.1 |
+| CHK-028 | REQ-002 / 场景级 | 资源引用：全部AST导入尺度、轴向、材质、贴图与Prefab引用正确 | [检查计划](../reviews/sakura-town-全阶段-b01.md) 1.0.1 |
 
 ## 实际结果与证据
 

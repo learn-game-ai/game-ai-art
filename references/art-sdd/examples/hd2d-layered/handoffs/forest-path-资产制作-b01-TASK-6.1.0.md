@@ -1,12 +1,12 @@
 # 示例：forest-path · 资产制作-b01 · TASK-6.1.0
 
-版本：1.0.0
+版本：1.0.1
 
 采用 H-01–H-07、F-01–F-04、ART-158–ART-166。
 
 | 项目 | 内容 |
 | --- | --- |
-| TASK / 执行角色 | [../tasks/TASK-6.1.0.md](../tasks/TASK-6.1.0.md) 1.0.0 / art-image-artist |
+| TASK / 执行角色 | [../tasks/TASK-6.1.0.md](../tasks/TASK-6.1.0.md) 1.0.1 / art-image-artist |
 | 对应 REQ / AST | REQ-002 / AST-002、AST-003 |
 | 本次可写范围 | assets/AST-002/、assets/AST-003/；预期handoffs/forest-path-资产制作-b01-TASK-6.1.0.md及同名证据目录/ |
 | 提议任务状态 / 结果依据 | 待开始 / 未派发、未启动；SRC-001 |
@@ -21,17 +21,17 @@
 | 对象 | 路径 | 文档版本 | 产物 / 工程基线版本 | 用途 |
 | --- | --- | --- | --- | --- |
 | 规格 | ../spec.md | 2.0.0 | 不适用 | 输入 |
-| 任务 | ../tasks/TASK-6.1.0.md | 1.0.0 | 尚无产物 | 依赖与写入范围 |
-| 来源及确认 | ../sources.md | 1.0.0 | 不适用 | 确认有效范围 |
-| 审核清单 | ../reviews/forest-path-全阶段-b01.md | 1.0.0 | 无证据 | 验收计划 |
+| 任务 | ../tasks/TASK-6.1.0.md | 1.0.1 | 尚无产物 | 依赖与写入范围 |
+| 来源及确认 | ../sources.md | 2.0.0 | 不适用 | 确认有效范围 |
+| 审核清单 | ../reviews/forest-path-全阶段-b01.md | 1.0.1 | 无证据 | 验收计划 |
 | 参考详情 | ../references/forest-path-设计基准-b01.md | 1.0.0 | 参考图尚未生成 | 风格与尺寸 |
-| 资产总览 | ../assets.md | 2.0.0 | 尚未制作 | 当前范围 |
-| 资产详情 | ../assets/AST-002.md | 1.0.0 | 尚未制作 | 输入输出与预算 |
-| 资产详情 | ../assets/AST-003.md | 1.0.0 | 尚未制作 | 输入输出与预算 |
-| 独立提示词 | ../prompts/AST-002-far-mid-b01-TASK-4.1.0.md | 1.0.0 | 无生成产物 | 拆图要求 |
-| 独立提示词 | ../prompts/AST-003-path-b01-TASK-4.1.0.md | 1.0.0 | 无生成产物 | 拆图要求 |
-| 前置任务 | ../tasks/TASK-5.1.0.md | 1.0.0 | 尚无产物 | G5之前拆图依赖 |
-| 前置任务 | ../tasks/TASK-5.2.0.md | 1.0.0 | 尚无产物 | G5之前拆图依赖 |
+| 资产总览 | ../assets.md | 2.0.1 | 尚未制作 | 当前范围 |
+| 资产详情 | ../assets/AST-002.md | 1.0.1 | 尚未制作 | 输入输出与预算 |
+| 资产详情 | ../assets/AST-003.md | 1.0.1 | 尚未制作 | 输入输出与预算 |
+| 独立提示词 | ../prompts/AST-002-far-mid-b01-TASK-4.1.0.md | 1.0.1 | 无生成产物 | 拆图要求 |
+| 独立提示词 | ../prompts/AST-003-path-b01-TASK-4.1.0.md | 1.0.1 | 无生成产物 | 拆图要求 |
+| 前置任务 | ../tasks/TASK-5.1.0.md | 1.0.1 | 尚无产物 | G5之前拆图依赖 |
+| 前置任务 | ../tasks/TASK-5.2.0.md | 1.0.1 | 尚无产物 | G5之前拆图依赖 |
 
 ## 当前结果与实际产物
 
@@ -44,11 +44,11 @@
 
 | 证据层 | CHK / 审核报告及版本 | 环境与方法 | 结果 | 证据路径及版本 |
 | --- | --- | --- | --- | --- |
-| 静态检查 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.0 | 计划按spec.md 2.0.0，实际验证尚未执行 | 未检查 | 无 |
-| 引擎导入 / 运行 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.0 | 计划按spec.md 2.0.0，实际验证尚未执行 | 未检查 | 无 |
-| 目标平台构建 / 启动 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.0 | 计划按spec.md 2.0.0，实际验证尚未执行 | 未检查 | 无 |
-| 实际画面对照 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.0 | 计划按spec.md 2.0.0，实际验证尚未执行 | 未检查 | 无 |
-| 目标设备性能 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.0 | 计划按spec.md 2.0.0，实际验证尚未执行 | 未检查 | 无 |
+| 静态检查 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.1 | 计划按spec.md 2.0.0，实际验证尚未执行 | 未检查 | 无 |
+| 引擎导入 / 运行 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.1 | 计划按spec.md 2.0.0，实际验证尚未执行 | 未检查 | 无 |
+| 目标平台构建 / 启动 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.1 | 计划按spec.md 2.0.0，实际验证尚未执行 | 未检查 | 无 |
+| 实际画面对照 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.1 | 计划按spec.md 2.0.0，实际验证尚未执行 | 未检查 | 无 |
+| 目标设备性能 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.1 | 计划按spec.md 2.0.0，实际验证尚未执行 | 未检查 | 无 |
 
 检查详情在 reviews/ 维护，本表按实际报告引用。
 
