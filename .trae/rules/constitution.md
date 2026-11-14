@@ -1,8 +1,6 @@
-版本：2.0.0
-
 ## 通用规则
 
-以下规则适用于 command、agent、skill 及其产生的文档。
+以下规则适用于 command、agent、skill、rule 及其产生的文档。
 
 - **G-01｜原子性**：每条规则只约束一个行为。
 - **G-02｜唯一性**：同一规则只在一个位置维护。
@@ -47,7 +45,7 @@
 
 ## 文档版本与修订
 
-适用范围：本节规则对 command、agent、skill 仅适用于其产生的文档，不适用于 command、agent、skill 本体。
+适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体。
 
 - **V-01｜版本标识**：每份受管理文档必须标明版本号。
 - **V-02｜修订递增**：每次修订必须增加版本号。

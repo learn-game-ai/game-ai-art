@@ -5,8 +5,6 @@ alwaysApply: false
 
 # 美术流程配置维护
 
-版本：2.0.3
-
 适用对象：本项目 commands、agents、skills、rules、documents 及 docs 配套资料的维护；CFG-013–CFG-020、CFG-026 同时适用于项目工作单元的引用、资源保留及 TASK 分配。
 
 公共约束入口：[rules.md](rules.md)。通用要求引用 G-01–G-07、W-01–W-08、S-01–S-08、V-01–V-11、T-01–T-12；不在本文件重定义。
