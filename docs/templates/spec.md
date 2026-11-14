@@ -1,6 +1,6 @@
 # <场景名称> · 场景规格
 
-版本：2.0.0
+版本：1.0.0
 
 采用 Q-06–Q-08、ART-050–ART-060。来源、建议、假设与确认记录在 sources.md；资料登记在 references.md 与 references/。
 

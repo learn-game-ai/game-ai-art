@@ -1,6 +1,6 @@
 # 美术场景制作流程
 
-版本：1.0.2
+版本：1.0.0
 
 主 Agent 使用 `art-sdd-workflow` 维护阶段与交接。共同规范见 [共享规则](../.trae/rules/art-sdd.md)，场景正式记录使用同一套 [模板](templates/)。执行任务按 [TASK 执行文档](../.trae/rules/art-sdd.md#task-执行文档) 约定记录在工作单元的 `tasks/` 中。
 

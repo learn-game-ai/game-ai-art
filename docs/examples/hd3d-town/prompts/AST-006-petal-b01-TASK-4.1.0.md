@@ -1,6 +1,6 @@
 # 示例：sakura-town · AST-006-petal-b01 · TASK-4.1.0
 
-版本：1.0.1
+版本：1.0.0
 
 采用 ART-066、ART-067、ART-070；提示词来源与确认另见 sources.md。
 
@@ -18,8 +18,8 @@
 
 | 输入 | 路径 | 文档版本 | 参考 / 产物版本 | 用途 |
 | --- | --- | --- | --- | --- |
-| 规格 | ../spec.md | 2.0.0 | 不适用 | 镜头与尺寸 |
-| 资产详情 | ../assets/AST-006.md | 1.0.1 | 尚未制作 | 预算与输出范围 |
+| 规格 | ../spec.md | 1.0.0 | 不适用 | 镜头与尺寸 |
+| 资产详情 | ../assets/AST-006.md | 1.0.0 | 尚未制作 | 预算与输出范围 |
 | G3参考图 | 预期 references/AST-001_town_1.0.0.png | 不适用 | 目标1.0.0，尚未生成及确认 | 花瓣色板与风格对照 |
 
 ## 完整提示词正文
@@ -34,4 +34,4 @@
 
 | AST | 视图 / 分层要求 | 拆图预期输出 | 实际生成文件及产物版本 | CHK / 审核报告及版本 |
 | --- | --- | --- | --- | --- |
-| AST-006 | 64×64px透明RGBA单元素，显示尺寸0.06m | 预期 references/AST-006/AST-006_petal_views_1.0.0.png | 无 | [../reviews/sakura-town-全阶段-b01.md](../reviews/sakura-town-全阶段-b01.md) 1.0.1 / 未检查 |
+| AST-006 | 64×64px透明RGBA单元素，显示尺寸0.06m | 预期 references/AST-006/AST-006_petal_views_1.0.0.png | 无 | [../reviews/sakura-town-全阶段-b01.md](../reviews/sakura-town-全阶段-b01.md) 1.0.0 / 未检查 |

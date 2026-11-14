@@ -1,13 +1,13 @@
 # 场景填写范例
 
-版本：1.0.3
+版本：1.0.0
 
 两套范例按[当前模板包](../templates/README.md)展示总览与详情的填写方式。图片、模型、Unity工程、Player与运行证据均未生成，G0–G8均未提交或确认。设计参数及待核实环境集中记录在各自的sources.md。
 
 | 路线 | 规格入口 | 任务入口 | 资产入口 | 来源与修订 |
 | --- | --- | --- | --- | --- |
-| HD-3D樱花小镇 | [spec.md](hd3d-town/spec.md) 2.0.0 | [tasks.md](hd3d-town/tasks.md) 2.0.0 | [assets.md](hd3d-town/assets.md) 2.0.1 | [sources.md](hd3d-town/sources.md)、[changes.md](hd3d-town/changes.md) 2.0.0 |
-| HD-2D森林小径 | [spec.md](hd2d-layered/spec.md) 2.0.0 | [tasks.md](hd2d-layered/tasks.md) 2.0.0 | [assets.md](hd2d-layered/assets.md) 2.0.1 | [sources.md](hd2d-layered/sources.md)、[changes.md](hd2d-layered/changes.md) 2.0.0 |
+| HD-3D樱花小镇 | [spec.md](hd3d-town/spec.md) 1.0.0 | [tasks.md](hd3d-town/tasks.md) 1.0.0 | [assets.md](hd3d-town/assets.md) 1.0.0 | [sources.md](hd3d-town/sources.md)、[changes.md](hd3d-town/changes.md) 1.0.0 |
+| HD-2D森林小径 | [spec.md](hd2d-layered/spec.md) 1.0.0 | [tasks.md](hd2d-layered/tasks.md) 1.0.0 | [assets.md](hd2d-layered/assets.md) 1.0.0 | [sources.md](hd2d-layered/sources.md)、[changes.md](hd2d-layered/changes.md) 1.0.0 |
 
 ## 阅读顺序
 

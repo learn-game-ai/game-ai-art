@@ -1,6 +1,6 @@
 # 示例：forest-path · 事实来源与确认
 
-版本：2.0.0
+版本：1.0.0
 
 采用 S-01–S-08、Q-01–Q-05、A-06–A-11、ART-109–ART-112。来源编号采用 `SRC-001` 形式。
 
@@ -20,18 +20,18 @@
 
 | 节点 / 材料规则 | SRC | 规格路径及版本 | 审阅材料路径及文档 / 产物版本 | 审核报告及结论 | 材料提交状态 / 日期 / 回复定位 | 用户确认状态 | 确认原文或原始消息定位 / 日期 | 确认有效范围 / 重审范围 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| G0 场景规格 / ART-080 | SRC-003；无确认来源 | spec.md 2.0.0 | 当前规格与待明确项 | reviews/forest-path-全阶段-b01.md 1.0.1 / 未检查 | 未提交 / — / — | 待确认 | — | 当前完整示例范围 |
-| G1 参考图提示词 / ART-081 | SRC-003；无确认来源 | spec.md 2.0.0 | prompts/AST-001-plan-b01-TASK-1.1.0.md、prompts/AST-001-forest-b01-TASK-1.1.0.md 1.0.1 | reviews/forest-path-全阶段-b01.md 1.0.1 / 未检查 | 未提交 / — / — | 待确认 | — | 平面图与场景参考提示词 |
-| G2 平面设计图 / ART-082 | SRC-003；无确认来源 | spec.md 2.0.0 | 预期references/AST-001_forest_plan_1.0.0.png；尚未生成 | reviews/forest-path-全阶段-b01.md 1.0.1 / 未检查 | 未提交 / — / — | 待确认 | — | 图层、通路与镜头覆盖 |
-| G3 场景参考图 / ART-083 | SRC-003；无确认来源 | spec.md 2.0.0 | 预期references/AST-001_forest_1.0.0.png；尚未生成 | reviews/forest-path-全阶段-b01.md 1.0.1 / 未检查 | 未提交 / — / — | 待确认 | — | 固定镜头构图与风格 |
-| G4 资产规划 / ART-084 | SRC-003；无确认来源 | spec.md 2.0.0 | assets.md 2.0.1及全部资产详情1.0.1；prompts.md与独立提示词1.0.1；tasks.md 2.0.0及全部任务详情1.0.1 | reviews/forest-path-全阶段-b01.md 1.0.1 / 未检查 | 未提交 / — / — | 待确认 | — | 全部AST、预算、提示词、优先级与依赖 |
-| G5 拆图成果 / ART-085 | SRC-003；无确认来源 | spec.md 2.0.0 | 预期AST-002至AST-005全部拆图1.0.0及同镜头对照；尚未生成 | reviews/forest-path-全阶段-b01.md 1.0.1 / 未检查 | 未提交 / — / — | 待确认 | — | 当前完整制作范围 |
-| G6 资产检查 / AST-002 / ART-086 | SRC-003；无确认来源 | spec.md 2.0.0 | 预期两层PNG与预览1.0.0；尚未制作 | reviews/forest-path-全阶段-b01.md 1.0.1 / 未检查 | 未提交 / — / — | 待确认 | — | 图层用于雏形与完整布局 |
-| G6 资产检查 / AST-003 / ART-086 | SRC-003；无确认来源 | spec.md 2.0.0 | 预期瓦片PNG、映射与拼接预览1.0.0；尚未制作 | reviews/forest-path-全阶段-b01.md 1.0.1 / 未检查 | 未提交 / — / — | 待确认 | — | 瓦片用于雏形与完整布局 |
-| G6 资产检查 / AST-004 / ART-086 | SRC-003；无确认来源 | spec.md 2.0.0 | 预期树桩PNG与预览1.0.0；尚未制作 | reviews/forest-path-全阶段-b01.md 1.0.1 / 未检查 | 未提交 / — / — | 待确认 | — | 摆件用于完整布局 |
-| G6 资产检查 / AST-005 / ART-086 | SRC-003；无确认来源 | spec.md 2.0.0 | 预期角色PNG、帧表与预览1.0.0；尚未制作 | reviews/forest-path-全阶段-b01.md 1.0.1 / 未检查 | 未提交 / — / — | 待确认 | — | 角色用于交互 |
-| G7 场景雏形 / ART-087 | SRC-003；无确认来源 | spec.md 2.0.0 | 预期unity/Assets/Scenes/ForestPath.unity及LAY-001 1.0.0；尚未制作 | reviews/forest-path-全阶段-b01.md 1.0.1 / 未检查 | 未提交 / — / — | 待确认 | — | 比例、主要地标与通路 |
-| G8 布局确认 / ART-088 | SRC-003；无确认来源 | spec.md 2.0.0 | 预期完整布局LAY-001 1.1.0、关键镜头与通路证据；尚未制作 | reviews/forest-path-全阶段-b01.md 1.0.1 / 未检查 | 未提交 / — / — | 待确认 | — | 完整布局与渲染、交互接入范围 |
+| G0 场景规格 / ART-080 | SRC-003；无确认来源 | spec.md 1.0.0 | 当前规格与待明确项 | reviews/forest-path-全阶段-b01.md 1.0.0 / 未检查 | 未提交 / — / — | 待确认 | — | 当前完整示例范围 |
+| G1 参考图提示词 / ART-081 | SRC-003；无确认来源 | spec.md 1.0.0 | prompts/AST-001-plan-b01-TASK-1.1.0.md、prompts/AST-001-forest-b01-TASK-1.1.0.md 1.0.0 | reviews/forest-path-全阶段-b01.md 1.0.0 / 未检查 | 未提交 / — / — | 待确认 | — | 平面图与场景参考提示词 |
+| G2 平面设计图 / ART-082 | SRC-003；无确认来源 | spec.md 1.0.0 | 预期references/AST-001_forest_plan_1.0.0.png；尚未生成 | reviews/forest-path-全阶段-b01.md 1.0.0 / 未检查 | 未提交 / — / — | 待确认 | — | 图层、通路与镜头覆盖 |
+| G3 场景参考图 / ART-083 | SRC-003；无确认来源 | spec.md 1.0.0 | 预期references/AST-001_forest_1.0.0.png；尚未生成 | reviews/forest-path-全阶段-b01.md 1.0.0 / 未检查 | 未提交 / — / — | 待确认 | — | 固定镜头构图与风格 |
+| G4 资产规划 / ART-084 | SRC-003；无确认来源 | spec.md 1.0.0 | assets.md 1.0.0及全部资产详情1.0.0；prompts.md与独立提示词1.0.0；tasks.md 1.0.0及全部任务详情1.0.0 | reviews/forest-path-全阶段-b01.md 1.0.0 / 未检查 | 未提交 / — / — | 待确认 | — | 全部AST、预算、提示词、优先级与依赖 |
+| G5 拆图成果 / ART-085 | SRC-003；无确认来源 | spec.md 1.0.0 | 预期AST-002至AST-005全部拆图1.0.0及同镜头对照；尚未生成 | reviews/forest-path-全阶段-b01.md 1.0.0 / 未检查 | 未提交 / — / — | 待确认 | — | 当前完整制作范围 |
+| G6 资产检查 / AST-002 / ART-086 | SRC-003；无确认来源 | spec.md 1.0.0 | 预期两层PNG与预览1.0.0；尚未制作 | reviews/forest-path-全阶段-b01.md 1.0.0 / 未检查 | 未提交 / — / — | 待确认 | — | 图层用于雏形与完整布局 |
+| G6 资产检查 / AST-003 / ART-086 | SRC-003；无确认来源 | spec.md 1.0.0 | 预期瓦片PNG、映射与拼接预览1.0.0；尚未制作 | reviews/forest-path-全阶段-b01.md 1.0.0 / 未检查 | 未提交 / — / — | 待确认 | — | 瓦片用于雏形与完整布局 |
+| G6 资产检查 / AST-004 / ART-086 | SRC-003；无确认来源 | spec.md 1.0.0 | 预期树桩PNG与预览1.0.0；尚未制作 | reviews/forest-path-全阶段-b01.md 1.0.0 / 未检查 | 未提交 / — / — | 待确认 | — | 摆件用于完整布局 |
+| G6 资产检查 / AST-005 / ART-086 | SRC-003；无确认来源 | spec.md 1.0.0 | 预期角色PNG、帧表与预览1.0.0；尚未制作 | reviews/forest-path-全阶段-b01.md 1.0.0 / 未检查 | 未提交 / — / — | 待确认 | — | 角色用于交互 |
+| G7 场景雏形 / ART-087 | SRC-003；无确认来源 | spec.md 1.0.0 | 预期unity/Assets/Scenes/ForestPath.unity及LAY-001 1.0.0；尚未制作 | reviews/forest-path-全阶段-b01.md 1.0.0 / 未检查 | 未提交 / — / — | 待确认 | — | 比例、主要地标与通路 |
+| G8 布局确认 / ART-088 | SRC-003；无确认来源 | spec.md 1.0.0 | 预期完整布局LAY-001 1.1.0、关键镜头与通路证据；尚未制作 | reviews/forest-path-全阶段-b01.md 1.0.0 / 未检查 | 未提交 / — / — | 待确认 | — | 完整布局与渲染、交互接入范围 |
 
 ## 确认要求调整
 

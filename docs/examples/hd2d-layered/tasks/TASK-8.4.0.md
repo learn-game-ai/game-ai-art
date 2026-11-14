@@ -1,6 +1,6 @@
 # 示例：forest-path · TASK-8.4.0 · 验收 / 构建与全量复查
 
-版本：1.0.1
+版本：1.0.0
 
 采用 T-02–T-12、ART-120–ART-129、ART-130–ART-146、ART-152–ART-155。
 
@@ -28,16 +28,16 @@
 
 | 对象 | 路径 | 文档版本 | 产物 / 工程基线版本 | 来源 SRC |
 | --- | --- | --- | --- | --- |
-| 当前规格 | ../spec.md | 2.0.0 | 不适用 | SRC-003 |
-| 模板及规则基准 | ../sources.md | 2.0.0 | 不适用 | SRC-002 |
-| 前置任务详情 | TASK-8.3.0.md | 1.0.1 | 尚无产物 | SRC-003 |
+| 当前规格 | ../spec.md | 1.0.0 | 不适用 | SRC-003 |
+| 模板及规则基准 | ../sources.md | 1.0.0 | 不适用 | SRC-002 |
+| 前置任务详情 | TASK-8.3.0.md | 1.0.0 | 尚无产物 | SRC-003 |
 | 设计参考说明 | ../references/forest-path-设计基准-b01.md | 1.0.0 | 参考图尚未生成 | SRC-003 |
 
 ## 依赖关系
 
 | 前置 TASK / 工程约束 / 用户目标 | 前置结果或所需条件 | 前置节点确认对象及版本 | 有效范围 / SRC |
 | --- | --- | --- | --- |
-| [TASK-8.3.0.md](TASK-8.3.0.md) 1.0.1 | 前置交付及关联CHK通过 | 所需节点：G8 | 尚无有效确认；见 ../sources.md |
+| [TASK-8.3.0.md](TASK-8.3.0.md) 1.0.0 | 前置交付及关联CHK通过 | 所需节点：G8 | 尚无有效确认；见 ../sources.md |
 
 ## 执行内容
 
@@ -54,9 +54,9 @@
 
 | CHK | 检查对象 | 方法与通过条件 | 审核详情 |
 | --- | --- | --- | --- |
-| CHK-013 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 | macOS Apple Silicon构建成功，从ForestPath入口启动，WASD/碰撞/相机正常，无脚本或资源错误 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.1 |
-| CHK-014 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 | macOS Player，M1 8GB、1280×720、800瓦片+25摆件+1角色，预热10秒采样60秒，P95≤16.7ms，纹理≤32MiB | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.1 |
-| CHK-015 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 | Unity工程Assets及.meta、Packages锁定文件、ProjectSettings、入口Scene、Player、操作说明和证据齐全，确认版本有效 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.1 |
+| CHK-013 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 | macOS Apple Silicon构建成功，从ForestPath入口启动，WASD/碰撞/相机正常，无脚本或资源错误 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.0 |
+| CHK-014 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 | macOS Player，M1 8GB、1280×720、800瓦片+25摆件+1角色，预热10秒采样60秒，P95≤16.7ms，纹理≤32MiB | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.0 |
+| CHK-015 | REQ-001、REQ-002、REQ-003、REQ-004、REQ-005、REQ-006 / 场景级 | Unity工程Assets及.meta、Packages锁定文件、ProjectSettings、入口Scene、Player、操作说明和证据齐全，确认版本有效 | [../reviews/forest-path-全阶段-b01.md](../reviews/forest-path-全阶段-b01.md) 1.0.0 |
 
 ## 实际结果与证据
 
