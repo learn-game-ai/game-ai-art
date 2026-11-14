@@ -1,6 +1,6 @@
 ## 通用规则
 
-适用范围：以下规则适用于 command、agent、skill、rule 及其产生的文档。
+适用范围：以下规则适用于 command、agent、skill、rule 及其产生的文档。同样适用 `AGENTS.md`、`README.md` 文件。
 
 - **G-01｜原子性**：每条规则只约束一个行为。
 - **G-02｜唯一性**：同一规则只在一个位置维护。
@@ -12,7 +12,7 @@
 
 ## 语言与表达
 
-适用范围：以下规则适用于 command、agent、skill、rule 及其产生的文档。
+适用范围：以下规则适用于 command、agent、skill、rule 及其产生的文档。同样适用 `AGENTS.md`、`README.md` 文件。
 
 - **W-01｜语言**：默认使用中文，必要的技术名称保留原文。
 - **W-02｜简洁**：只保留影响理解、决策或执行的信息。
@@ -25,7 +25,7 @@
 
 ## 需求与事实来源
 
-适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体。`README.md` 文件同样不适用本规则。
+适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体和 `AGENTS.md`、`README.md` 文件。
 
 - **S-01｜集中记录**：事实来源统一记录在 `sources.md`。
 - **S-02｜记录范围**：用户需求、确认、反馈、建议及外部依据均纳入事实来源记录。
@@ -38,7 +38,7 @@
 
 ## 澄清与 spec 编写
 
-适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体。`README.md` 文件同样不适用本规则。
+适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体和 `AGENTS.md`、`README.md` 文件。
 
 - **Q-01｜上下文检查**：编写 spec 前，先检查已有需求、确认记录和项目约束。
 - **Q-02｜允许补充**：上下文能够明确推导的信息，可以由 Agent 补充。
@@ -51,7 +51,7 @@
 
 ## 文档版本与修订
 
-适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体。`README.md` 文件同样不适用本规则。
+适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体和 `AGENTS.md`、`README.md` 文件。
 
 - **V-01｜版本标识**：每份受管理文档必须标明版本号。
 - **V-02｜修订递增**：每次修订必须增加版本号。
@@ -67,7 +67,7 @@
 
 ## 任务管理
 
-适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体。`README.md` 文件同样不适用本规则。
+适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体和 `AGENTS.md`、`README.md` 文件。
 
 - **T-01｜任务总表**：任务总览统一维护在 `tasks.md`。
 - **T-02｜任务详情**：每个任务的详细内容存放在 `tasks/` 目录。
@@ -84,7 +84,7 @@
 
 ## 审核与用户确认
 
-适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体。`README.md` 文件同样不适用本规则。
+适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体和 `AGENTS.md`、`README.md` 文件。
 
 - **A-01｜审核清单**：待审核清单存放在 `reviews/` 目录。
 - **A-02｜审核范围**：每份清单必须列出本次审核涉及的全部文档。
@@ -101,7 +101,7 @@
 
 ## 任务交接
 
-适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体。`README.md` 文件同样不适用本规则。
+适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体和 `AGENTS.md`、`README.md` 文件。
 
 - **H-01｜交接位置**：任务交接文档存放在 `handoffs/` 目录。
 - **H-02｜交接引用**：交接文档必须引用完成交接所需的全部相关文档。
@@ -113,7 +113,7 @@
 
 ## 公共文件命名规则
 
-适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体。`README.md` 文件同样不适用本规则。
+适用范围：本节规则对 command、agent、skill、rule 仅适用于其产生的文档，不适用于 command、agent、skill、rule 本体和 `AGENTS.md`、`README.md` 文件。
 
 - **F-01｜信息标识**：阶段性文档的文件名必须包含能够识别本次工作范围的标识。
 - **F-02｜阶段区分**：同一工作范围存在多个阶段或批次时，文件名必须包含阶段或批次标识。
