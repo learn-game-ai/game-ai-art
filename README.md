@@ -3,7 +3,7 @@
 面向 TRAE 的游戏美术场景制作流程，覆盖 HD-2D 与 HD-3D，从规格、参考图到资产、Unity 场景、构建与验收。
 
 - [开始使用](docs/README.md)：命令、流程和示例。
-- [配置导航](.trae/documents/README.md)：commands、agents、skills、rules、documents 的分工。
+- [配置导航](.trae/README.md)：commands、agents、skills、rules 的分工与维护入口。
 - [完整流程](docs/workflow.md) · [记录模板](docs/templates/)。
 
 在 TRAE 打开本仓库，输入：

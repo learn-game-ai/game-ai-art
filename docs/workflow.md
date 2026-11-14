@@ -73,7 +73,7 @@ G0 看规格，G1 审核提示词，G2 生成平面设计图并人工审核，G3
 
 ## 角色与技能
 
-[统筹技能](../.trae/skills/art-sdd-workflow/SKILL.md#调度表)维护阶段与角色的路由；各[角色文件](../.trae/agents/)列出对应技能和专属写入范围。维护配置时从[配置导航](../.trae/documents/README.md)进入。
+[统筹技能](../.trae/skills/art-sdd-workflow/SKILL.md#调度表)维护阶段与角色的路由；各[角色文件](../.trae/agents/)列出对应技能和专属写入范围。维护配置时从[配置导航](../.trae/README.md)进入。
 
 ## 一次资产交接
 

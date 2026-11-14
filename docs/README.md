@@ -49,7 +49,7 @@
 | command | 接收意图并选择流程入口 | [commands](../.trae/commands/) |
 | Agent | 确定谁负责、能写哪里、如何交接 | [agents](../.trae/agents/) |
 | Skill | 专业制作方法和阶段检查 | [skills](../.trae/skills/) |
-| documents | 配置导航与维护用法 | [配置导航](../.trae/documents/README.md) |
+| README.md | 配置导航与维护用法 | [配置导航](../.trae/README.md) |
 | 模板 | 单个场景的规格与过程记录 | [templates](templates/) |
 
 阅读 [完整流程](workflow.md)；参考 [二维示例](examples/hd2d-layered/spec.md) 和 [三维示例](examples/hd3d-town/spec.md)。示例只演示记录方式，所有制作产物均为预期路径，尚未生成或验收。
