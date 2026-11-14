@@ -1,31 +1,50 @@
 # 场景填写范例
 
-版本：1.0.0
+本目录包含两套美术场景文档范例，展示规格、任务、资产、提示词、审核与交接的填写方式。
 
-两套范例按[当前模板包](../templates/README.md)展示总览与详情的填写方式。图片、模型、Unity工程、Player与运行证据均未生成，G0–G8均未提交或确认。设计参数及待核实环境集中记录在各自的sources.md。
+## 范例目录
 
-| 路线 | 规格入口 | 任务入口 | 资产入口 | 来源与修订 |
-| --- | --- | --- | --- | --- |
-| HD-3D樱花小镇 | [spec.md](hd3d-town/spec.md) 1.0.0 | [tasks.md](hd3d-town/tasks.md) 1.0.0 | [assets.md](hd3d-town/assets.md) 1.0.0 | [sources.md](hd3d-town/sources.md)、[changes.md](hd3d-town/changes.md) 1.0.0 |
-| HD-2D森林小径 | [spec.md](hd2d-layered/spec.md) 1.0.0 | [tasks.md](hd2d-layered/tasks.md) 1.0.0 | [assets.md](hd2d-layered/assets.md) 1.0.0 | [sources.md](hd2d-layered/sources.md)、[changes.md](hd2d-layered/changes.md) 1.0.0 |
+| 范例 | 目录 | 展示内容 |
+| --- | --- | --- |
+| HD-3D 樱花小镇 | [hd3d-town/](hd3d-town/) | 三维街道、黏土材质、精灵角色与花瓣 |
+| HD-2D 森林小径 | [hd2d-layered/](hd2d-layered/) | 二维分层、视差、瓦片、角色与脚底排序遮挡 |
 
 ## 阅读顺序
 
-1. 阅读spec.md了解目标、镜头、路线预算与验收标准；查看sources.md了解假设和待明确项。
-2. 从tasks.md进入固定编号任务详情，查看优先级、前置条件、可写范围和预期交付。
-3. 从assets.md、prompts.md和references.md进入专业详情；独立提示词保存完整正文。
-4. 查看reviews.md及reviews/中的检查计划。handoffs/包含待执行交接的填写示例；handoffs.md暂为空，实际交接发生后再登记。
+1. 阅读 `spec.md`，了解目标、镜头、范围、预算与验收标准；查看 `sources.md` 中的设计假设和待明确项。
+2. 从 `tasks.md` 进入任务详情，查看优先级、依赖、可写范围和预期交付。
+3. 从 `references.md`、`assets.md` 和 `prompts.md` 进入设计基准、资产详情与完整提示词。
+4. 从 `reviews.md` 进入全阶段检查计划，再查看 `handoffs/` 中的资产制作交接范例。
 
-## 记录结构
+## 文档入口
 
-每套范例包含sources.md、changes.md、spec.md、references.md、tasks.md、reviews.md、handoffs.md、prompts.md、assets.md九份直属记录，以及references/、tasks/、reviews/、handoffs/、prompts/、assets/六类详情。
+每套范例包含九份总览或记录文档。
 
-来源、假设与确认在sources.md登记；文档修订在changes.md登记。tasks.md、assets.md和reviews.md分别索引任务、资产和审核详情。
+| 文件 | 内容 | 樱花小镇 | 森林小径 |
+| --- | --- | --- | --- |
+| `spec.md` | 场景目标、需求与验收标准 | [规格](hd3d-town/spec.md) | [规格](hd2d-layered/spec.md) |
+| `sources.md` | 来源、假设、待明确项与确认记录 | [来源](hd3d-town/sources.md) | [来源](hd2d-layered/sources.md) |
+| `changes.md` | 文档修订内容与原因 | [修订](hd3d-town/changes.md) | [修订](hd2d-layered/changes.md) |
+| `references.md` | 设计基准与参考详情索引 | [参考](hd3d-town/references.md) | [参考](hd2d-layered/references.md) |
+| `tasks.md` | 任务编号、名称、状态与详情索引 | [任务](hd3d-town/tasks.md) | [任务](hd2d-layered/tasks.md) |
+| `assets.md` | 资产总览与详情索引 | [资产](hd3d-town/assets.md) | [资产](hd2d-layered/assets.md) |
+| `prompts.md` | 独立提示词索引 | [提示词](hd3d-town/prompts.md) | [提示词](hd2d-layered/prompts.md) |
+| `reviews.md` | 审核范围、状态与检查计划索引 | [审核](hd3d-town/reviews.md) | [审核](hd2d-layered/reviews.md) |
+| `handoffs.md` | 实际交接总览，当前尚无记录 | [交接](hd3d-town/handoffs.md) | [交接](hd2d-layered/handoffs.md) |
 
-两套范例独立演示TASK字段用法。编号与阶段、执行顺序及文档版本分别登记；真实初始化按CFG-016–CFG-020分配项目唯一编号。
+## 详情目录
 
-独立阶段审核及最终交付任务在真实初始化时另行登记；本范例不虚构其项目编号。拆图与制作按详情中的P0→P1及依赖推进，G6汇集当前范围全部资产后再提交。模型与图像的输出路径均为预期，实际结果、证据和交付表暂为空。
+| 目录 | 内容 | 樱花小镇 | 森林小径 |
+| --- | --- | --- | --- |
+| `references/` | 场景设计基准 | [参考详情](hd3d-town/references/) | [参考详情](hd2d-layered/references/) |
+| `tasks/` | 各 TASK 的目标、交付物、验收与依赖 | [任务详情](hd3d-town/tasks/) | [任务详情](hd2d-layered/tasks/) |
+| `assets/` | 各 AST 的尺寸、预算与预期输出 | [资产详情](hd3d-town/assets/) | [资产详情](hd2d-layered/assets/) |
+| `prompts/` | 平面设计图、参考图与元素的完整提示词 | [提示词正文](hd3d-town/prompts/) | [提示词正文](hd2d-layered/prompts/) |
+| `reviews/` | 全阶段检查计划与 CHK 检查项 | [审核详情](hd3d-town/reviews/) | [审核详情](hd2d-layered/reviews/) |
+| `handoffs/` | 待执行的资产制作交接范例 | [交接详情](hd3d-town/handoffs/) | [交接详情](hd2d-layered/handoffs/) |
 
-## 本次检查范围
+## 范例状态
 
-检查两套范例的模板章节、表头与专业字段覆盖、本地Markdown链接、语义版本、TASK总表与详情一致性、REQ/AST/TASK/CHK关联和优先级依赖。未执行图像生成、Blender或Unity导入、运行、构建、画面和设备验证；审核计划中的技术结论均为“未检查”。
+两套范例均为文档填写示例，图片、模型、Unity 工程、Player 与运行证据尚未生成；G0–G8 均未提交或确认。模型和图像路径为预期输出，实际结果、证据及交付记录暂为空。
+
+樱花小镇的检查计划包含 28 项 CHK，森林小径包含 25 项 CHK，均未检查，审核状态为“待审核”。`handoffs/` 中已有交接填写范例，`handoffs.md` 尚无实际交接记录。
