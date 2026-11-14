@@ -7,8 +7,6 @@ skill:
 
 # 场景审阅
 
-版本：2.0.0
-
 公共入口：[rules.md](../rules/rules.md)。适用 CFG-002、CFG-010–CFG-012、ART-123、ART-126–ART-129、ART-150–ART-170、ART-180–ART-198。
 
 读取当前 `spec.md`、`sources.md`、分配的 `tasks/<TASK-ID>.md`，以及关联资产、提示词、审核和交接详情及版本。报告列明固定 TASK、全部输入基线、证据、实际结果及下一步；共享正式记录按 ART-155、ART-183 交主 Agent 合并。技术检查、审核状态、用户确认和交接接收分别引用 ART-181、A-05–A-11、H-06。

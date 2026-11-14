@@ -2,8 +2,6 @@
 description: 按已确认规格制作场景参考图并准备参考图确认
 ---
 
-版本：2.0.0
-
 读取[项目公共入口](../rules/rules.md)，采用 CFG-008、ART-080–ART-083、ART-090、ART-093、ART-094、ART-116。
 
 将命令后文本作为场景 ID/工作单元路径与视觉要求，读取[统筹技能](../skills/art-sdd-workflow/SKILL.md#命令入口)，执行 `art-reference` 入口及其初始化、前置和记录合并流程。

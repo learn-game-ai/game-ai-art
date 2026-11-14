@@ -8,8 +8,6 @@ skill:
 
 # 场景规划
 
-版本：2.0.0
-
 公共入口：[rules.md](../rules/rules.md)。适用 CFG-002、CFG-010–CFG-012、S-01–S-08、Q-01–Q-08、ART-126–ART-129、ART-150–ART-170。
 
 读取当前 `spec.md`、`sources.md`、分配的 `tasks/<TASK-ID>.md`，以及关联参考、资产、提示词、审核和交接详情及版本。交付报告列明固定 TASK、输入与草案版本、路径、检查证据、来源及修订草案；共享正式记录按 ART-155 交主 Agent 合并。

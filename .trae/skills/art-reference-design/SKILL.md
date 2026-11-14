@@ -5,8 +5,6 @@ description: 设计并制作平面设计图与场景参考图；确定构图风�
 
 # 参考图设计
 
-版本：2.0.0
-
 公共入口：[rules.md](../../rules/rules.md)。专项使用按 CFG-012，以用户指定范围为输入；场景流程按 ART-080–ART-083、ART-093–ART-094、ART-126–ART-129 核对前置、固定 TASK 及输入版本。
 
 记录接入：读取当前 `spec.md`、`sources.md`、分配的 `tasks/<TASK-ID>.md` 及关联参考和提示词详情。完整提示词写入分配的 `prompts/`，参考图与说明写入分配的 `references/`；`handoffs/` 报告提供产物与输入版本、来源及修订草案，由主 Agent 按 ART-155 合并 `prompts.md`、`references.md`、`sources.md`、`changes.md` 等正式记录。

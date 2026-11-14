@@ -5,8 +5,6 @@ description: 资产规划时编写 AST 清单、独立提示词与任务清单�
 
 # 资产规划与拆图
 
-版本：2.0.0
-
 公共入口：[rules.md](../../rules/rules.md)。专项使用按 CFG-012，以用户指定范围为输入；场景流程按 ART-083–ART-085、ART-126–ART-146 核对前置、固定 TASK 及输入版本。
 
 记录接入：读取当前 `spec.md`、`sources.md`、分配的 `tasks/<TASK-ID>.md` 及关联参考、资产和完整提示词详情。规划草案写入分配的 `planning/`，包含 `assets.md`/`assets/`、`prompts.md`/`prompts/`、`tasks.md`/`tasks/` 的合并材料；拆图写入分配的资产路径。报告写入 `handoffs/`，由主 Agent 按 ART-155 合并共享正式记录。

@@ -8,8 +8,6 @@ skill:
 
 # 渲染调校
 
-版本：2.0.0
-
 公共入口：[rules.md](../rules/rules.md)。适用 CFG-002、CFG-010–CFG-012、ART-101、ART-126–ART-129、ART-150–ART-170。
 
 读取当前 `spec.md`、`sources.md`、分配的 `tasks/<TASK-ID>.md`，以及关联资产、参考、布局和检查详情及版本。交付报告列明固定 TASK、输入与产物版本、实际路径、检查证据、来源及修订草案；共享正式记录按 ART-155 交主 Agent 合并。

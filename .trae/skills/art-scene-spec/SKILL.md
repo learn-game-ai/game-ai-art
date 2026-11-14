@@ -5,8 +5,6 @@ description: 编写美术场景规格；明确或补充场景需求、路线、�
 
 # 场景规格
 
-版本：2.0.1
-
 公共入口：[rules.md](../../rules/rules.md)。专项使用按 CFG-012，以用户指定范围为输入；场景流程按 ART-050、ART-080、ART-126–ART-129 核对固定 TASK、当前范围及输入版本。
 
 记录接入：读取当前 `spec.md`、`sources.md`、分配的 `tasks/<TASK-ID>.md` 及关联参考和检查详情。规格、初始 CHK 和来源草案写入分配的 `planning/`，`handoffs/` 报告提供版本、路径、未完成事项及下一步；由主 Agent 按 ART-155 合并共享正式记录。
