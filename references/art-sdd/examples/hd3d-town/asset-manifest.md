@@ -11,11 +11,11 @@
 | AST-005 | 角色 / 精灵 | REQ-002、REQ-005 | 1 | AST-001 v1；预期 references/AST-005/ 方向输入v1 | assets/AST-005/AST-005_hero_v1.png、frames-v1.md | 帧64×96px，显示高1.6m | 3×4帧，整图192×384 | art-image-artist | v1 | 待开始 | 未检查 |
 | AST-006 | 花瓣 / 粒子贴图 | REQ-002、REQ-005 | 最多120粒子 | AST-001 v1；预期 references/AST-006/ 透明输入v1 | assets/AST-006/AST-006_petal_v1.png | 64×64px，显示0.06m | RGBA | art-image-artist | v1 | 待开始 | 未检查 |
 
-关键项与 TASK 对应：AST-002/AST-004 涉及硬表面、窗灯与植被材质及360°结构，对应 P0 拆图 TASK-004 和资产制作 TASK-005；AST-005/AST-006 涉及方向帧、锚点与粒子透明组件，对应 P0 TASK-013/TASK-007；AST-003 为复用主色板的 P1 地面配套资产，对应 TASK-014/TASK-006。优先级与排序依据见 tasks.md。
+关键项与 TASK 对应：AST-002/AST-004 涉及硬表面、窗灯与植被材质及360°结构，对应 P0 拆图 TASK-5.1.0 和资产制作 TASK-6.1.0；AST-005/AST-006 涉及方向帧、锚点与粒子透明组件，对应 P0 TASK-5.2.0/TASK-6.2.0；AST-003 为复用主色板的 P1 地面配套资产，对应 TASK-5.3.0/TASK-6.3.0。优先级与排序依据见 tasks.md。
 
 ## 独立提示词与拆图输入
 
-G3 基准预期为 spec.md v1、AST-001 小镇参考 v1 及固定正交镜头；预算见上表。TASK-003 由 art-planner 编写下列独立提示词与含优先级的 TASK 清单，一并提交 G4；确认后 TASK-004/TASK-013、TASK-014 依次完成当前范围拆图并提交 G5。
+G3 基准预期为 spec.md v1、AST-001 小镇参考 v1 及固定正交镜头；预算见上表。TASK-4.1.0 由 art-planner 编写下列独立提示词与含优先级的 TASK 清单，一并提交 G4；确认后 TASK-5.1.0/TASK-5.2.0、TASK-5.3.0 依次完成当前范围拆图并提交 G5。
 
 | AST | 提示词版本 / 内容或链接 | 视图 / 分层要求 | 拆图预期输出 |
 | --- | --- | --- | --- |

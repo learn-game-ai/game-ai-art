@@ -28,7 +28,7 @@
 | 坐标系 | Unity Y向上，地面为XZ平面；固定对照镜头看向原点，角色正面朝+Z，街道沿X轴 |
 | 单位 | 米制，1场景单位=1m；尺寸与位置以m表示，速度以m/s表示；角色精灵PPU=60，60px对应1m |
 | 基准 | 地面y=0，角色高1.6m；单帧64×96px，96px帧高对应1.6m，实际可见角色高度在资产制作时核实；房屋4×3×3m（X/Y/Z），树高3m；模型锚点默认下底面中心，角色精灵锚点为脚底中心 |
-| 布局基准 | `LAY-001 v1` 预期见 `handoffs/TASK-008-layout.md` |
+| 布局基准 | `LAY-001 v1` 预期见 `handoffs/TASK-7.1.0/layout.md` |
 
 ## 需求
 
@@ -55,7 +55,7 @@
 | 角色图 | 单帧64×96px，3列×4行整图192×384；行0/1/2/3=前/左/右/后；第0帧待机，0…2帧移动，8 FPS |
 | 花瓣图 | 64×64 RGBA，无背景色边缘 |
 | 渲染 | 一个主方向光+环境光，阴影开启，GI/AO/景深本示例关闭；窗灯材质发光 |
-| 黏土初值 | Soften Materials开、Window Glow=1、Plate Tint白、Facade Tint=(1,0.94,0.88,1)、Clay Sheen=0、Cast Model Shadows开；URP角色材质映射与最终值在TASK-010记录 |
+| 黏土初值 | Soften Materials开、Window Glow=1、Plate Tint白、Facade Tint=(1,0.94,0.88,1)、Clay Sheen=0、Cast Model Shadows开；URP角色材质映射与最终值在TASK-8.2.0记录 |
 
 二维瓦片和视差不适用：世界采用3D组件与物理；角色精灵PPU=60，96px高对应1.6m，Pivot为脚底中心。源图行号从顶部计数，SpriteRenderer立牌保持朝向固定相机，物理根对象不随立牌旋转。
 
