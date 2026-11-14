@@ -5,9 +5,9 @@ alwaysApply: false
 
 # 美术流程配置维护
 
-版本：2.0.1
+版本：2.0.2
 
-适用对象：本项目 commands、agents、skills、rules、documents 及 references/art-sdd 配套资料的维护；CFG-013–CFG-020、CFG-026 同时适用于项目工作单元的引用、资源保留及 TASK 分配。
+适用对象：本项目 commands、agents、skills、rules、documents 及 docs、references/art-sdd 配套资料的维护；CFG-013–CFG-020、CFG-026 同时适用于项目工作单元的引用、资源保留及 TASK 分配。
 
 公共约束入口：[rules.md](rules.md)。通用要求引用 G-01–G-07、W-01–W-08、S-01–S-08、V-01–V-11、T-01–T-12；不在本文件重定义。
 
@@ -20,7 +20,7 @@ alwaysApply: false
 | CFG-003 | `.trae/skills/` | 专业执行步骤与检查；统筹技能的阶段路由和结果合并 |
 | CFG-004 | `.trae/rules/` | 共享约束及数据契约 |
 | CFG-005 | `.trae/documents/` | 当前执行定义的导航和维护用法 |
-| CFG-006 | `references/art-sdd/` | 使用流程、记录模板、填写示例及独立参考 |
+| CFG-006 | `docs/`、`references/art-sdd/` | `docs/` 存放使用指南、流程和记录模板；`references/art-sdd/` 存放填写示例及独立参考 |
 
 ## 维护方式
 

@@ -5,7 +5,7 @@ alwaysApply: false
 
 # 美术场景 SDD 共享规则
 
-版本：2.0.3
+版本：2.0.4
 
 适用对象：art 系列命令、执行角色、制作技能及 HD-2D/HD-3D 场景工作单元。G0–G8 用于场景制作，配置维护不归属制作阶段。
 
@@ -15,7 +15,7 @@ alwaysApply: false
 
 | 内容 | 位置 |
 | --- | --- |
-| 记录模板 | `references/art-sdd/templates/` |
+| 记录模板 | `docs/templates/` |
 | 填写示例 | `references/art-sdd/examples/` |
 | 教程与源素材 | `references/美术场景制作教程.md`、`references/教程资源/` |
 | 场景工作单元 | `scenes/<scene-id>/` |
