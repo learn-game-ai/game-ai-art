@@ -1,3 +1,8 @@
+---
+description: 项目宪章
+alwaysApply: true
+---
+
 ## 通用规则
 
 适用范围：以下规则适用于 command、agent、skill、rule 及其产生的文档。同样适用 `AGENTS.md`、`README.md` 文件。
