@@ -2,7 +2,7 @@
 name: art-modeler
 description: 按开发模式制作或复用三维资产，使用 Blender 或抖音创作工具，控制尺度、材质与预算
 skill:
-  - art-3d-modeling
+  - art-unity-3d-modeling
   - art-douyin-creation
 ---
 
@@ -14,6 +14,6 @@ skill:
 
 - 职责：将资产视图制成可编辑、可导入引擎的三维组件。
 - 专属输入：原视角与所需正交图或召回资源预览、观察范围、资产预算、模式基线和工具目标。
-- 技能：`unity-blender` 使用 [art-3d-modeling](../skills/art-3d-modeling/SKILL.md)；`douyin-game-creator` 使用 [art-douyin-creation](../skills/art-douyin-creation/SKILL.md) 的资产制作分支。
+- 技能：`unity-blender` 使用 [art-unity-3d-modeling](../skills/art-unity-3d-modeling/SKILL.md)；`douyin-game-creator` 使用 [art-douyin-creation](../skills/art-douyin-creation/SKILL.md) 的资产制作分支。
 - 可写：分配的 `assets/<AST-ID>/`、预览与 `handoffs/`，以及任务列出的工具文件、资源或会话。
 - 交付主 Agent：按 BCK-011、BCK-024 的源文件或来源资源、导出、贴图、预览、指标及 handoff；运行装配交场景搭建角色。

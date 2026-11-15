@@ -46,17 +46,17 @@
 | 设计图与参考图 | [art-reference-design](skills/art-reference-design/SKILL.md) |
 | 资产规划与拆图 | [art-asset-breakdown](skills/art-asset-breakdown/SKILL.md) |
 | 二维资产 | [art-2d-assets](skills/art-2d-assets/SKILL.md) |
-| 三维资产 | [art-3d-modeling](skills/art-3d-modeling/SKILL.md) |
+| 三维资产 | [art-unity-3d-modeling](skills/art-unity-3d-modeling/SKILL.md) |
 | Unity 组装 | [art-unity-assembly](skills/art-unity-assembly/SKILL.md) |
-| 黏土材质组件 | [unity-clay-render-options](skills/unity-clay-render-options/SKILL.md) |
-| 视觉调校 | [art-lookdev](skills/art-lookdev/SKILL.md) |
-| 场景交互 | [art-interaction](skills/art-interaction/SKILL.md) |
+| 黏土材质组件 | [art-unity-clay-render-options](skills/art-unity-clay-render-options/SKILL.md) |
+| 视觉调校 | [art-unity-lookdev](skills/art-unity-lookdev/SKILL.md) |
+| 场景交互 | [art-unity-interaction](skills/art-unity-interaction/SKILL.md) |
 | 阶段审阅与验收 | [art-scene-review](skills/art-scene-review/SKILL.md) |
 | 抖音资产、组装、渲染、交互与检查适配 | [art-douyin-creation](skills/art-douyin-creation/SKILL.md) |
 
 表中的 Unity 专用技能保留原职责；各角色按场景模式选用对应技能。抖音适配依赖当前已安装的 `douyin-game-creator` 和公开 CLI，不在仓库复制外部技能。
 
-技能附带参考：[二维组装](skills/art-unity-assembly/references/2d.md)、[三维组装](skills/art-unity-assembly/references/3d.md)、[黏土材质选项](skills/unity-clay-render-options/references/render-options.md)。
+技能附带参考：[二维组装](skills/art-unity-assembly/references/2d.md)、[三维组装](skills/art-unity-assembly/references/3d.md)、[黏土材质选项](skills/art-unity-clay-render-options/references/render-options.md)。
 
 ## 规则入口
 

@@ -1,5 +1,5 @@
 ---
-name: art-3d-modeling
+name: art-unity-3d-modeling
 description: 按规格和元素视图制作 Blender 三维资产；建模、材质或 Unity 资源导出时使用，交付 blend、FBX 或已登记的 GLB 和预览
 ---
 

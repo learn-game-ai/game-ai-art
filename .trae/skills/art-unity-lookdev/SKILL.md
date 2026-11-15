@@ -1,6 +1,6 @@
 ---
-name: art-lookdev
-description: 调校 Unity 场景整体视觉；在既定布局和镜头下调整材质、灯光、二维调色或后期时使用，单独处理黏土组件参数用 unity-clay-render-options
+name: art-unity-lookdev
+description: 调校 Unity 场景整体视觉；在既定布局和镜头下调整材质、灯光、二维调色或后期时使用，单独处理黏土组件参数用 art-unity-clay-render-options
 ---
 
 # 渲染与风格
@@ -22,7 +22,7 @@ description: 调校 Unity 场景整体视觉；在既定布局和镜头下调整
 1. 保存同镜头调整前画面及当前参数，确认场景可运行且布局匹配。
 2. **2D**：先调色板、层间明暗与视觉重心。URP 2D Renderer 需要受光时使用 Sprite-Lit 与 Light 2D；不受光图层使用 Sprite-Unlit，按需求配置 Shader Graph 或 Volume。像素资源核对 Point 过滤与缩放，分层模糊按明确方案实现。
 3. **3D**：先 Lighting 环境与主 Directional Light，再阴影、曝光、色调映射，最后按当前管线启用烘焙 GI、探针、AO、Bloom 或景深。核实相机后期、Volume Layer Mask、Renderer Feature 与质量档位；Built-in/HDRP 使用各自支持方案。
-4. 需要柔和黏土组件时，读取 `.trae/skills/unity-clay-render-options/SKILL.md`；组件材质参数与全局灯光分开调试。
+4. 需要柔和黏土组件时，读取 `.trae/skills/art-unity-clay-render-options/SKILL.md`；组件材质参数与全局灯光分开调试。
 5. 一轮只调整能归因的一组参数，保存前后对照和最终值。检查主体、轮廓、材质区分、窗灯和阴影，不只比较总体亮度。
 6. 在 Game 视图和目标 Player 复查透明、投影、景深焦点与色彩空间，检查 Shader 变体、材质兼容性和性能，保留已确认布局。
 

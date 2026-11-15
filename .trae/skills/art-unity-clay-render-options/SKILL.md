@@ -1,6 +1,6 @@
 ---
-name: unity-clay-render-options
-description: 在 Unity Prefab 中实现或调整柔化、窗灯、立牌染色、外墙染色、光泽与投影六个黏土材质选项；用于组件材质处理，全局灯光和后期使用 art-lookdev
+name: art-unity-clay-render-options
+description: 在 Unity Prefab 中实现或调整柔化、窗灯、立牌染色、外墙染色、光泽与投影六个黏土材质选项；用于组件材质处理，全局灯光和后期使用 art-unity-lookdev
 ---
 
 # Unity 黏土组件参数

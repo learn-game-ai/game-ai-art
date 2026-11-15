@@ -1,5 +1,5 @@
 ---
-name: art-interaction
+name: art-unity-interaction
 description: 实现 Unity 场景交互；接入粒子、Animator、WASD 移动、碰撞或跟随相机时使用，检查首帧和缩放联动
 ---
 
