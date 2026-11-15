@@ -14,7 +14,6 @@ alwaysApply: false
 | 内容 | 位置 |
 | --- | --- |
 | 记录模板 | `docs/templates/` |
-| 教程与源素材 | `references/美术场景制作教程.md`、`references/教程资源/` |
 | 场景工作单元 | `scenes/<scene-id>/` |
 | 正式记录 | 工作单元直属；文件职责按宪章 |
 | TASK 执行文档 | 工作单元 `tasks/<TASK-ID>.md` |
