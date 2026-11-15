@@ -5,6 +5,8 @@ description: 实现 Unity 场景交互；接入粒子、Animator、WASD 移动�
 
 # 粒子、角色与相机
 
+仅用于 `unity-blender` 或独立 Unity 交互。先读取 [Unity 契约](../../rules/art-unity.md)，实际 Editor 操作按 UNI-001；抖音模式由角色路由到 `art-douyin-creation`。
+
 公共入口：[rules.md](../../rules/rules.md)。专项使用按 CFG-012，以用户指定范围为输入；场景流程按 ART-101、ART-106、ART-113、ART-126–ART-129 核对前置、固定 TASK 及输入版本。
 
 记录接入：读取当前 `spec.md`、`sources.md`、分配的 `tasks/<TASK-ID>.md` 及关联资产、布局和检查详情。输出写入已分配工程路径，组件参数、操作和检查证据随 `handoffs/` 报告交付；按 ART-154–ART-170 提供版本、实际路径及来源/修订草案，由主 Agent 合并共享正式记录。

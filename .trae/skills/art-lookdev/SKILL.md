@@ -5,6 +5,8 @@ description: 调校 Unity 场景整体视觉；在既定布局和镜头下调整
 
 # 渲染与风格
 
+仅用于 `unity-blender` 或独立 Unity 调校。先读取 [Unity 契约](../../rules/art-unity.md)，实际 Editor 操作按 UNI-001；抖音模式由角色路由到 `art-douyin-creation`。
+
 公共入口：[rules.md](../../rules/rules.md)。专项使用按 CFG-012，以用户指定范围为输入；场景流程按 ART-101、ART-126–ART-129 核对前置、固定 TASK 及输入版本。
 
 记录接入：读取当前 `spec.md`、`sources.md`、分配的 `tasks/<TASK-ID>.md` 及关联资产、参考、布局和检查详情。输出写入已分配工程路径，最终参数、同镜头对照和检查证据随 `handoffs/` 报告交付；按 ART-154–ART-170 提供版本、实际路径及来源/修订草案，由主 Agent 合并共享正式记录。

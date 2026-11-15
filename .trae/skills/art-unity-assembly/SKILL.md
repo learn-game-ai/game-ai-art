@@ -5,6 +5,8 @@ description: 将资产组装为 Unity 场景；导入资源、制作 Prefab、�
 
 # Unity 组装
 
+仅用于 `unity-blender` 或独立 Unity 组装。先读取 [Unity 契约](../../rules/art-unity.md)，实际 Editor 操作按 UNI-001 加载 `unity-skills`。抖音模式由角色路由到 `art-douyin-creation`。
+
 公共入口：[rules.md](../../rules/rules.md)。专项使用按 CFG-012，以用户指定范围为输入；场景流程按 ART-096–ART-105、ART-117–ART-118、ART-126–ART-129 核对前置、固定 TASK 及输入版本。
 
 记录接入：读取当前 `spec.md`、`sources.md`、分配的 `tasks/<TASK-ID>.md` 及关联资产、布局和检查详情。输出写入已分配工程路径，AST 到 Prefab/Tile/材质的映射、布局参数、测试路线和证据随 `handoffs/` 报告交付；按 ART-063–ART-067、ART-070–ART-072、ART-154–ART-170 提供详情与索引合并材料，由主 Agent 合并共享正式记录。

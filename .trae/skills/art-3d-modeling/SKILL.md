@@ -5,6 +5,8 @@ description: 按规格和元素视图制作 Blender 三维资产；建模、材�
 
 # 三维资产制作
 
+场景流程仅用于 `unity-blender`，先读取 [Unity 契约](../../rules/art-unity.md)。抖音模式由角色路由到 `art-douyin-creation`；独立 Blender 资产制作仍可直接使用本技能。
+
 公共入口：[rules.md](../../rules/rules.md)。专项使用按 CFG-012，以用户指定范围为输入；场景流程按 ART-024–ART-033、ART-085–ART-086、ART-126–ART-129 核对前置、固定 TASK 及输入版本。
 
 记录接入：读取当前 `spec.md`、`sources.md`、分配的 `tasks/<TASK-ID>.md` 及关联的资产、完整提示词和视图详情。输出写入已分配资产路径，导出参数、预览和检查证据随 `handoffs/` 报告交付；按 ART-063–ART-067、ART-070–ART-072、ART-154–ART-165 提供详情及索引合并材料，由主 Agent 合并共享正式记录。
