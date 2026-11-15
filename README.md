@@ -18,7 +18,7 @@
 
    ```text
    /art-start sakura-town --backend unity-blender 使用 Unity 2021 LTS 与 URP 渲染管线，制作可漫游的 HD-3D 日式小镇，先编写规格后。
-   /art-start island --backend douyin-game-creator 参考王者荣耀农场玩法，制作农场小岛，先编写规格。模型使用Tripo模式。项目路径：/Users/bytedance/Library/Application\ Support/AI\ World\ Creator/projects/project-ba91aa84-3079-4715-a108-f16061d1870d
+   /art-start island --backend douyin-game-creator HD-3D 参考王者荣耀农场玩法，制作农场小岛，先编写规格。模型使用Tripo模式。项目路径：/Users/bytedance/Library/Application\ Support/AI\ World\ Creator/projects/project-ba91aa84-3079-4715-a108-f16061d1870d
    ```
 
    制作二维场景时，可将目标改为 HD-2D 森林小径，并说明二维分层、瓦片与四方向角色等需求。
