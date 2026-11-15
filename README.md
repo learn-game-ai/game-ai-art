@@ -17,7 +17,7 @@
 2. 输入场景 ID 和制作目标，例如：
 
    ```text
-   /art-start sakura-town --backend unity-blender 制作可漫游的 HD-3D 日式小镇，先编写规格。
+   /art-start sakura-town --backend unity-blender 使用 Unity 2021 LTS 与 URP 渲染管线，制作可漫游的 HD-3D 日式小镇，先编写规格后。
    /art-start island --backend douyin-game-creator 制作可漫游海岛，先编写规格。
    ```
 

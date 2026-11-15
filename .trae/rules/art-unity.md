@@ -47,4 +47,4 @@ alwaysApply: false
 - **UNI-001｜Editor 操作**：实际操作 Unity Editor 时加载当前可用的 `unity-skills` 并遵循其操作协议。
 - **UNI-002｜工具预检**：按本次阶段核实图像能力、Blender、Unity Editor、目标平台 Build Support 及自动化能力。
 - **UNI-003｜Player 交付**：最终交付提供规格目标平台的 Player 构建及启动证据。
-- **UNI-004｜验证分层**：Editor Play Mode 不替代 Player 构建、启动及目标设备验证。
+- **UNI-004｜验证分层**：Editor Play Mode 不替代 Player 构建、启动及目标平台验证。
